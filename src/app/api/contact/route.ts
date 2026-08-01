@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createMessage } from "@/lib/db";
+import { sanityWriteClient } from "@/lib/sanityWriteClient";
 
 export async function POST(req: NextRequest) {
   const body = await req.json();
@@ -14,14 +14,26 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Enter a valid email address" }, { status: 400 });
   }
 
-  const saved = createMessage({
-    id: crypto.randomUUID(),
-    name,
-    email,
-    service: service || "Not specified",
-    message,
-    createdAt: new Date().toISOString(),
-  });
+  if (!process.env.SANITY_API_WRITE_TOKEN) {
+    console.error("SANITY_API_WRITE_TOKEN is not set — contact submission was not saved.");
+    return NextResponse.json(
+      { error: "Contact form isn't fully configured yet. Please email us directly." },
+      { status: 503 }
+    );
+  }
 
-  return NextResponse.json({ ok: true, message: saved }, { status: 201 });
+  try {
+    await sanityWriteClient.create({
+      _type: "message",
+      name,
+      email,
+      service: service || "Not specified",
+      message,
+    });
+  } catch (err) {
+    console.error("Failed to save contact message to Sanity:", err);
+    return NextResponse.json({ error: "Something went wrong. Please try again." }, { status: 500 });
+  }
+
+  return NextResponse.json({ ok: true }, { status: 201 });
 }

@@ -1,44 +1,54 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { site, services } from "@/lib/site";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-line bg-navy text-paper">
+    <footer className="bg-dark-band text-dark-band-ink">
       <div className="mx-auto max-w-6xl px-6 py-14">
-        <div className="grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+        <div className="grid gap-10 md:grid-cols-[1.1fr_1fr_1fr_1fr]">
           <div>
             <div className="font-display text-lg font-semibold">{site.name}</div>
-            <p className="mt-3 max-w-xs text-sm text-paper/60">{site.tagline}</p>
+            <p className="mt-3 max-w-xs text-sm text-dark-band-ink-soft">{site.tagline}</p>
           </div>
 
           <div>
-            <div className="font-mono text-[11px] uppercase tracking-widest text-paper/40">
-              Sitemap
+            <div className="font-mono text-[11px] uppercase tracking-widest text-dark-band-ink-soft">
+              Company
             </div>
-            <div className="mt-3 flex flex-col gap-2 text-sm text-paper/70">
-              <Link href="/work">Work</Link>
-              <Link href="/about">About</Link>
-              <Link href="/contact">Contact</Link>
+            <div className="mt-3 flex flex-col gap-2 text-sm text-dark-band-ink-soft">
+              <Link href="/about" className="transition hover:text-dark-band-ink">About</Link>
+              <Link href="/work" className="transition hover:text-dark-band-ink">Work</Link>
+              <Link href="/contact" className="transition hover:text-dark-band-ink">Contact</Link>
             </div>
           </div>
 
           <div>
-            <div className="font-mono text-[11px] uppercase tracking-widest text-paper/40">
+            <div className="font-mono text-[11px] uppercase tracking-widest text-dark-band-ink-soft">
+              Services
+            </div>
+            <div className="mt-3 flex flex-col gap-2 text-sm text-dark-band-ink-soft">
+              {services.map((s) => (
+                <Link key={s.key} href="/#services" className="transition hover:text-dark-band-ink">
+                  {s.title}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div className="font-mono text-[11px] uppercase tracking-widest text-dark-band-ink-soft">
               Contact
             </div>
-            <div className="mt-3 flex flex-col gap-2 text-sm text-paper/70">
-              <a href={`mailto:${site.email}`}>{site.email}</a>
+            <div className="mt-3 flex flex-col gap-2 text-sm text-dark-band-ink-soft">
+              <a href={`mailto:${site.email}`} className="transition hover:text-dark-band-ink">{site.email}</a>
               <span>{site.phone}</span>
               <span>{site.location}</span>
             </div>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-paper/10 pt-6 text-xs text-paper/40 md:flex-row md:items-center md:justify-between">
+        <div className="mt-12 border-t border-white/10 pt-6 text-xs text-dark-band-ink-soft">
           <span>© {new Date().getFullYear()} {site.name}. All systems operational.</span>
-          <Link href="/admin" className="hover:text-paper/70">
-            Studio login
-          </Link>
         </div>
       </div>
     </footer>

@@ -2,58 +2,76 @@ import Hero from "@/components/Hero";
 import ServiceGrid from "@/components/ServiceGrid";
 import ProcessSection from "@/components/ProcessSection";
 import ProjectCard from "@/components/ProjectCard";
+import CtaBand from "@/components/CtaBand";
+import Reveal from "@/components/Reveal";
 import Link from "next/link";
-import { getProjects } from "@/lib/db";
+import { getFeaturedProjects } from "@/lib/sanity-projects";
 
-export default function Home() {
-  const featured = getProjects().filter((p) => p.featured).slice(0, 3);
+export default async function Home() {
+  const featured = await getFeaturedProjects(3);
 
   return (
     <>
       <Hero />
+
+      <CtaBand heading="Know roughly what you need? Let's scope it." />
+
       <ServiceGrid />
+
+      <CtaBand heading="Need one of these, or all five under one team?" />
+
       <ProcessSection />
 
       <section className="mx-auto max-w-6xl px-6 py-24">
-        <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
-          <div className="max-w-lg">
-            <div className="font-mono text-[11px] uppercase tracking-widest text-blue">
-              Selected work
+        <Reveal>
+          <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
+            <div className="max-w-lg">
+              <div className="font-mono text-[11px] uppercase tracking-widest text-blue">
+                Case Studies
+              </div>
+              <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink">
+                Systems we&apos;ve actually shipped.
+              </h2>
             </div>
-            <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
-              Systems we've actually shipped.
-            </h2>
+            <Link
+              href="/work"
+              className="font-mono text-[13px] uppercase tracking-wide text-blue hover:underline"
+            >
+              View all work →
+            </Link>
           </div>
-          <Link
-            href="/work"
-            className="font-mono text-[13px] uppercase tracking-wide text-blue hover:underline"
-          >
-            View all work →
-          </Link>
-        </div>
+        </Reveal>
 
-        <div className="grid gap-6 md:grid-cols-3">
-          {featured.map((p) => (
-            <ProjectCard key={p.id} project={p} />
-          ))}
-        </div>
+        {featured.length === 0 ? (
+          <p className="text-ink-soft">Case studies are being added — check back shortly.</p>
+        ) : (
+          <div className="grid gap-6 md:grid-cols-3">
+            {featured.map((p, i) => (
+              <Reveal key={p._id} delay={i * 0.08}>
+                <ProjectCard project={p} />
+              </Reveal>
+            ))}
+          </div>
+        )}
       </section>
 
-      <section className="border-t border-line bg-navy py-20 text-paper">
-        <div className="mx-auto max-w-6xl px-6 text-center">
-          <h2 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">
+      <CtaBand heading="Like what you see? Let's talk about yours." />
+
+      <section className="bg-dark-band py-20 text-dark-band-ink">
+        <Reveal className="mx-auto max-w-6xl px-6 text-center">
+          <h2 className="font-display text-3xl font-bold tracking-tight md:text-4xl">
             Have a web, mobile, or AI system to build?
           </h2>
-          <p className="mx-auto mt-4 max-w-md text-paper/65">
-            Tell us the scope. We'll tell you honestly what it takes to ship it.
+          <p className="mx-auto mt-4 max-w-md text-dark-band-ink-soft">
+            Tell us the scope. We&apos;ll tell you honestly what it takes to ship it.
           </p>
           <Link
             href="/contact"
-            className="mt-8 inline-block rounded-full bg-blue px-7 py-3 font-mono text-[13px] uppercase tracking-wide text-white transition hover:bg-blue-soft hover:text-ink"
+            className="btn-primary mt-8 inline-block px-7 py-3 font-mono text-[13px] uppercase tracking-wide transition hover:opacity-90"
           >
-            Start a project
+            Start a Project
           </Link>
-        </div>
+        </Reveal>
       </section>
     </>
   );

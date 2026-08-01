@@ -42,8 +42,8 @@ export default function ContactPage() {
   return (
     <section className="mx-auto max-w-3xl px-6 py-20">
       <div className="font-mono text-[11px] uppercase tracking-widest text-blue">Contact</div>
-      <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-ink">
-        Tell us what you're building.
+      <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-ink">
+        Tell us what you&apos;re building.
       </h1>
       <p className="mt-4 max-w-lg text-ink-soft">
         Reply within 1–2 business days. Or reach us directly at{" "}
@@ -54,10 +54,10 @@ export default function ContactPage() {
       </p>
 
       {status === "sent" ? (
-        <div className="mt-10 rounded-xl border border-line bg-paper-raised p-8">
+        <div className="card mt-10 p-8">
           <h2 className="font-display text-xl font-semibold text-ink">Message sent.</h2>
           <p className="mt-2 text-ink-soft">
-            Thanks — we'll get back to you at the email you gave us.
+            Thanks — we&apos;ll get back to you at the email you gave us.
           </p>
         </div>
       ) : (
@@ -74,6 +74,7 @@ export default function ContactPage() {
               <option>Mobile (Android/iOS)</option>
               <option>Custom Software</option>
               <option>AI Integration</option>
+              <option>WhatsApp Automation</option>
               <option>Not sure yet</option>
             </select>
           </Field>
@@ -94,7 +95,7 @@ export default function ContactPage() {
           <button
             type="submit"
             disabled={status === "sending"}
-            className="mt-2 w-fit rounded-full bg-ink px-7 py-3 font-mono text-[13px] uppercase tracking-wide text-paper transition hover:bg-blue disabled:opacity-60"
+            className="btn-primary mt-2 w-fit px-7 py-3 font-mono text-[13px] uppercase tracking-wide transition hover:opacity-90 disabled:opacity-60"
           >
             {status === "sending" ? "Sending…" : "Send message"}
           </button>

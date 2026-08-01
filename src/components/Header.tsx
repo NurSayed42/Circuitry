@@ -17,10 +17,12 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <Link href="/" className="font-display text-lg font-semibold tracking-tight text-ink">
-          {site.name}
-          <span className="ml-2 align-middle font-mono text-[10px] font-normal text-blue">
-            /studio
+        <Link href="/" className="flex items-baseline gap-3">
+          <span className="font-display text-lg font-bold tracking-tight text-ink">
+            {site.name}
+          </span>
+          <span className="hidden font-mono text-[11px] text-ink-soft sm:inline">
+            {site.tagline}
           </span>
         </Link>
 
@@ -36,9 +38,9 @@ export default function Header() {
           ))}
           <Link
             href="/contact"
-            className="rounded-full bg-ink px-5 py-2 font-mono text-[13px] uppercase tracking-wide text-paper transition hover:bg-blue"
+            className="btn-primary px-5 py-2 font-mono text-[13px] uppercase tracking-wide transition hover:opacity-90"
           >
-            Start a project
+            Start a Project
           </Link>
         </nav>
 
@@ -70,9 +72,9 @@ export default function Header() {
           <Link
             href="/contact"
             onClick={() => setOpen(false)}
-            className="mt-2 rounded-full bg-ink px-5 py-2 text-center font-mono text-[13px] uppercase tracking-wide text-paper"
+            className="btn-primary mt-2 px-5 py-2 text-center font-mono text-[13px] uppercase tracking-wide"
           >
-            Start a project
+            Start a Project
           </Link>
         </nav>
       )}
