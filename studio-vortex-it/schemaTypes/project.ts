@@ -47,14 +47,14 @@ export default defineType({
     }),
     defineField({
       name: "problem",
-      title: "Problem",
+      title: "Challenge",
       type: "text",
       rows: 3,
       description: "What was broken or missing before this project. Shown on the case study.",
     }),
     defineField({
       name: "description",
-      title: "What Was Built",
+      title: "Solution",
       type: "text",
       rows: 6,
       description: "Approach and stack — the narrative of what was actually delivered.",
@@ -62,7 +62,7 @@ export default defineType({
     }),
     defineField({
       name: "outcome",
-      title: "Outcome",
+      title: "Business Result",
       type: "text",
       rows: 3,
       description:

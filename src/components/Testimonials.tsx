@@ -20,7 +20,7 @@ export default function Testimonials({ testimonials }: { testimonials: Testimoni
     <section className="mx-auto max-w-6xl px-6 py-24">
       <Reveal>
         <div className="mb-12 max-w-lg">
-          <div className="font-mono text-[11px] uppercase tracking-widest text-blue">
+          <div className="font-mono text-[12px] uppercase tracking-widest text-blue">
             What clients say
           </div>
           <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink">
@@ -35,7 +35,7 @@ export default function Testimonials({ testimonials }: { testimonials: Testimoni
             <div className="card h-full p-6">
               <p className="text-sm leading-relaxed text-ink-soft">&ldquo;{t.quote}&rdquo;</p>
               <div className="mt-4 font-display text-sm font-semibold text-ink">{t.author}</div>
-              <div className="font-mono text-[11px] text-ink-soft">
+              <div className="font-mono text-[12px] text-ink-soft">
                 {t.role}, {t.company}
               </div>
             </div>

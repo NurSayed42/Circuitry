@@ -4,9 +4,11 @@ import Reveal from "@/components/Reveal";
 export default function CtaBand({
   heading,
   cta = "Start a Project",
+  href = "/start-a-project",
 }: {
   heading: string;
   cta?: string;
+  href?: string;
 }) {
   return (
     <section className="border-t border-line bg-paper py-14">
@@ -15,8 +17,8 @@ export default function CtaBand({
           {heading}
         </h2>
         <Link
-          href="/contact"
-          className="btn-primary px-7 py-3 font-mono text-[13px] uppercase tracking-wide transition hover:opacity-90"
+          href={href}
+          className="btn-primary px-7 py-3 font-mono text-[14px] uppercase tracking-wide transition hover:opacity-90"
         >
           {cta}
         </Link>

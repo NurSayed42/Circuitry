@@ -3,7 +3,23 @@ import { sanityWriteClient } from "@/lib/sanityWriteClient";
 
 export async function POST(req: NextRequest) {
   const body = await req.json();
-  const { name, email, service, message } = body;
+  // `source` distinguishes the lightweight /contact form from the detailed
+  // /start-a-project intake form. The rest of the project-intake fields are
+  // optional so this one route can serve both.
+  const {
+    name,
+    email,
+    message,
+    service,
+    company,
+    budget,
+    timeline,
+    source,
+    industry,
+    currentSoftware,
+    expectedUsers,
+    additionalNeeds,
+  } = body;
 
   if (!name || !email || !message) {
     return NextResponse.json({ error: "Name, email, and message are required" }, { status: 400 });
@@ -27,8 +43,16 @@ export async function POST(req: NextRequest) {
       _type: "message",
       name,
       email,
-      service: service || "Not specified",
       message,
+      source: source === "project" ? "project" : "general",
+      ...(service && { service }),
+      ...(company && { company }),
+      ...(budget && { budget }),
+      ...(timeline && { timeline }),
+      ...(industry && { industry }),
+      ...(currentSoftware && { currentSoftware }),
+      ...(expectedUsers && { expectedUsers }),
+      ...(Array.isArray(additionalNeeds) && additionalNeeds.length > 0 && { additionalNeeds }),
     });
   } catch (err) {
     console.error("Failed to save contact message to Sanity:", err);

@@ -3,6 +3,10 @@ import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { CursorProvider } from "@/components/CursorContext";
+import CustomCursor from "@/components/CustomCursor";
+import SmoothScroll from "@/components/SmoothScroll";
+
 
 const inter = Inter({
   subsets: ["latin"],
@@ -18,9 +22,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Circuitry Labs — Web, Mobile & AI Systems",
+  title: "Circuitry Labs | Product Engineering Company for Custom Software & AI Solutions",
   description:
-    "We design and build web platforms, Android & iOS apps, and AI-enabled software systems — end to end, from architecture to deployment.",
+    "Circuitry Labs is a product engineering company that designs, builds, and maintains custom software, AI solutions, and mobile applications for startups, growing businesses, and software partners worldwide.",
 };
 
 export default function RootLayout({
@@ -29,15 +33,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      data-scroll-behavior="smooth"
-      className={`${inter.variable} ${manrope.variable}`}
-    >
+    <html lang="en" className={`${inter.variable} ${manrope.variable}`}>
       <body className="antialiased">
-        <Header />
-        <main>{children}</main>
-        <Footer />
+        <CursorProvider>
+          <SmoothScroll />
+          <CustomCursor />
+          <Header />
+          <main>{children}</main>
+          <Footer />
+        </CursorProvider>
       </body>
     </html>
   );

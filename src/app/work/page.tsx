@@ -33,7 +33,7 @@ export default function WorkPage() {
     <section className="mx-auto max-w-6xl px-6 py-20">
       <Reveal>
         <div className="max-w-lg">
-          <div className="font-mono text-[11px] uppercase tracking-widest text-blue">Work</div>
+          <div className="font-mono text-[12px] uppercase tracking-widest text-blue">Work</div>
           <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-ink">
             Everything we&apos;ve built, filed by category.
           </h1>
@@ -44,7 +44,7 @@ export default function WorkPage() {
             <button
               key={c.key}
               onClick={() => setFilter(c.key)}
-              className={`rounded-full border px-4 py-2 font-mono text-[12px] uppercase tracking-wide transition ${
+              className={`rounded-full border px-4 py-2 font-mono text-[13px] uppercase tracking-wide transition ${
                 filter === c.key
                   ? "border-blue bg-blue text-white"
                   : "border-line text-ink-soft hover:border-blue hover:text-blue"

@@ -18,9 +18,53 @@ const message = {
       validation: (Rule: { required: () => unknown }) => Rule.required(),
     },
     {
+      name: "source",
+      title: "Source",
+      description: "Which form this came from.",
+      type: "string",
+      options: { list: ["general", "project"] },
+    },
+    {
       name: "service",
       title: "Service requested",
       type: "string",
+    },
+    {
+      name: "company",
+      title: "Company",
+      type: "string",
+    },
+    {
+      name: "budget",
+      title: "Budget range",
+      type: "string",
+    },
+    {
+      name: "timeline",
+      title: "Timeline",
+      type: "string",
+    },
+    {
+      name: "industry",
+      title: "Industry",
+      type: "string",
+    },
+    {
+      name: "currentSoftware",
+      title: "Current software",
+      type: "string",
+    },
+    {
+      name: "expectedUsers",
+      title: "Expected number of users",
+      type: "string",
+    },
+    {
+      name: "additionalNeeds",
+      title: "Additional needs",
+      description: "e.g. Mobile app, AI features, Admin panel, Hosting, Maintenance plan.",
+      type: "array",
+      of: [{ type: "string" }],
     },
     {
       name: "message",

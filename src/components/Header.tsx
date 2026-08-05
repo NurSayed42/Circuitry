@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useState } from "react";
 import { site } from "@/lib/site";
+import CursorTarget from "@/components/CursorTarget";
 
 const links = [
-  { href: "/#services", label: "Services" },
+  { href: "/services", label: "Services" },
   { href: "/work", label: "Work" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
@@ -16,32 +17,39 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <Link href="/" className="flex items-baseline gap-3">
-          <span className="font-display text-lg font-bold tracking-tight text-ink">
-            {site.name}
-          </span>
-          <span className="hidden font-mono text-[11px] text-ink-soft sm:inline">
-            {site.tagline}
-          </span>
-        </Link>
-
-        <nav className="hidden items-center gap-8 md:flex">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="font-mono text-[13px] uppercase tracking-wide text-ink-soft transition hover:text-ink"
-            >
-              {l.label}
-            </Link>
-          ))}
-          <Link
-            href="/contact"
-            className="btn-primary px-5 py-2 font-mono text-[13px] uppercase tracking-wide transition hover:opacity-90"
-          >
-            Start a Project
+      <div className="mx-auto flex h-[var(--header-h)] max-w-6xl items-center justify-between px-6">
+        <CursorTarget variant="link">
+          <Link href="/">
+            <span className="font-display text-lg font-bold tracking-tight text-ink transition-colors duration-300 hover:text-blue">
+              {site.name}
+            </span>
           </Link>
+        </CursorTarget>
+
+        <nav className="hidden items-center gap-10 md:flex">
+          {links.map((l) => (
+            <CursorTarget key={l.href} variant="link">
+              <Link
+                href={l.href}
+                className="group relative block py-2 font-mono text-[14px] uppercase tracking-wide"
+              >
+                <span className="block h-4.5 overflow-hidden">
+                  <span className="flex flex-col transition-transform duration-300 ease-out group-hover:-translate-y-1/2">
+                    <span className="block leading-4.5 text-ink-soft">{l.label}</span>
+                    <span className="block leading-4.5 text-ink">{l.label}</span>
+                  </span>
+                </span>
+              </Link>
+            </CursorTarget>
+          ))}
+          <CursorTarget variant="link">
+            <Link
+              href="/start-a-project"
+              className="rounded-full border border-line px-5 py-2.5 font-mono text-[14px] uppercase tracking-wide text-ink transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-blue hover:text-blue"
+            >
+              Discuss Your Project
+            </Link>
+          </CursorTarget>
         </nav>
 
         <button
@@ -58,23 +66,23 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="flex flex-col gap-1 border-t border-line bg-paper px-6 py-4 md:hidden">
+        <nav className="flex flex-col gap-1 border-t border-line bg-paper px-3 py-4 md:hidden">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className="py-2 font-mono text-sm uppercase tracking-wide text-ink-soft"
+              className="py-2 font-mono text-sm uppercase tracking-wide text-ink-soft transition-colors duration-300 hover:text-ink"
             >
               {l.label}
             </Link>
           ))}
           <Link
-            href="/contact"
+            href="/start-a-project"
             onClick={() => setOpen(false)}
-            className="btn-primary mt-2 px-5 py-2 text-center font-mono text-[13px] uppercase tracking-wide"
+            className="mt-2 rounded-full border border-line px-5 py-2 text-center font-mono text-[14px] uppercase tracking-wide text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-blue hover:text-blue"
           >
-            Start a Project
+            Discuss Your Project
           </Link>
         </nav>
       )}

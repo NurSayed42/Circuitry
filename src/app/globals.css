@@ -6,9 +6,9 @@
   --paper-raised: #FFFFFF;
   --ink: #0B1220;
   --ink-soft: #5B6472;
-  --blue: #FF6A1A;
-  --blue-dark: #E4590F;
-  --blue-soft: #FFF0E4;
+  --blue: #2563EB;
+  --blue-dark: #1D4ED8;
+  --blue-soft: #DBEAFE;
   --accent-violet: #14213D;
   --line: #E5E8EE;
   --dark-band: #0A0F1E;
@@ -18,6 +18,10 @@
   --amber: #FFB020;
   --amber-soft: #FFF3D9;
   --font-mono: var(--font-body);
+
+  /* Single source of truth for the sticky header's height — Header.tsx and
+     Hero.tsx (h-svh minus this) both read it, so they can't drift apart. */
+  --header-h: 4.75rem;
 }
 
 @theme inline {
@@ -46,9 +50,10 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+/* No `scroll-behavior: smooth` here — Lenis (see SmoothScroll.tsx) drives
+   its own per-frame scrollTo animation on pages that use it, and native CSS
+   smooth-scroll re-animates each of those calls independently, producing a
+   periodic stutter instead of one continuous motion. */
 
 body {
   background: var(--paper);
@@ -113,7 +118,99 @@ body {
 .btn-outline-dark:hover {
   border-color: var(--blue);
   color: var(--blue);
-  background: rgba(255, 106, 26, 0.08);
+  background: rgba(37, 99, 235, 0.08);
+}
+
+/* Scope card background loops (ScopingSection.tsx) — content-specific
+   ambient motion behind each card's text. Hovering the card (`.group`)
+   speeds each one up by shortening its animation-duration. */
+@keyframes scopeBeam {
+  from {
+    transform: translateX(-40%);
+  }
+  to {
+    transform: translateX(340%);
+  }
+}
+.scope-anim-beam {
+  animation: scopeBeam 2.5s linear infinite;
+}
+.group:hover .scope-anim-beam {
+  animation-duration: 1.1s;
+}
+
+@keyframes scopeDotUp {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-70%);
+    opacity: 1;
+  }
+}
+@keyframes scopeDotDown {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(70%);
+    opacity: 1;
+  }
+}
+.scope-anim-dot-up {
+  animation: scopeDotUp 2.2s ease-in-out infinite;
+}
+.scope-anim-dot-down {
+  animation: scopeDotDown 2.2s ease-in-out infinite 0.4s;
+}
+.group:hover .scope-anim-dot-up,
+.group:hover .scope-anim-dot-down {
+  animation-duration: 1.1s;
+}
+
+@keyframes scopeSpark {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(220%, 220%);
+    opacity: 0;
+  }
+}
+.scope-anim-spark {
+  animation: scopeSpark 3s ease-in-out infinite;
+}
+.group:hover .scope-anim-spark {
+  animation-duration: 1.4s;
+}
+
+@keyframes scopeRocket {
+  0% {
+    transform: translateX(-20%) translateY(0);
+  }
+  50% {
+    transform: translateX(150%) translateY(-6px);
+  }
+  100% {
+    transform: translateX(320%) translateY(0);
+  }
+}
+.scope-anim-rocket {
+  animation: scopeRocket 3.5s ease-in-out infinite;
+}
+.group:hover .scope-anim-rocket {
+  animation-duration: 1.8s;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -125,34 +222,23 @@ body {
   }
 }
 
-.draw-line {
-  stroke-dasharray: 400;
-  stroke-dashoffset: 400;
-  animation: draw 1.4s ease forwards;
-}
-
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-.fade-up {
-  animation: fadeUp 0.6s ease both;
-}
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 :focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 2px;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.field-input:focus-visible {
+  outline: none;
 }

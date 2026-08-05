@@ -1,141 +1,149 @@
+"use client";
+
 import Link from "next/link";
+import { Check } from "lucide-react";
+import { motion, useReducedMotion, type Transition } from "framer-motion";
+import BusinessFlowVisual from "@/components/BusinessFlowVisual";
+
+const EASE: Transition["ease"] = [0.16, 1, 0.3, 1];
+
+// Entrance timing — headline, then sub-headline, then CTAs, then the
+// visual, then the trust bar settles in last.
+const DELAY_BADGE = 0;
+const DELAY_HEADLINE = 0.1;
+const DELAY_SUBHEAD = 0.25;
+const DELAY_CTA = 0.4;
+const DELAY_VISUAL = 0.5;
+const DELAY_METRICS = 0.65;
+
+const metrics = [
+  {
+    header: "Direct Engineer Collaboration",
+    subtext: "Talk straight to the people building your system — no account managers in between",
+  },
+  {
+    header: "Enterprise Engineering Practices",
+    subtext: "Clean architecture, code reviews, and CI/CD-ready workflows on every project",
+  },
+  {
+    header: "Documentation Included",
+    subtext: "Every handoff comes with docs your team can actually use",
+  },
+  {
+    header: "Long-Term Maintenance Available",
+    subtext: "We stay on after launch with ongoing support and maintenance plans",
+  },
+];
+
+const trustBar = [
+  "Direct Engineer Access",
+  "Full Source Code Ownership",
+  "Fixed Scope & Milestones",
+  "30–90 Day Warranty",
+];
 
 export default function Hero() {
+  const reduceMotion = useReducedMotion();
+
+  const rise = (delay: number) =>
+    reduceMotion
+      ? {}
+      : {
+          initial: { opacity: 0, y: 24 },
+          animate: { opacity: 1, y: 0 },
+          transition: { duration: 0.6, delay, ease: EASE },
+        };
+
   return (
-    <section className="relative overflow-hidden bg-dark-band">
+    <section className="relative flex items-center overflow-hidden bg-dark-band py-10 md:h-[calc(100svh-var(--header-h))] md:py-0">
       <div
         className="pointer-events-none absolute inset-0 opacity-40"
         style={{
           background:
-            "radial-gradient(600px circle at 85% 10%, rgba(255,106,26,0.18), transparent 60%), radial-gradient(500px circle at 10% 90%, rgba(255,106,26,0.10), transparent 60%)",
+            "radial-gradient(600px circle at 85% 10%, rgba(37,99,235,0.18), transparent 60%), radial-gradient(500px circle at 10% 90%, rgba(37,99,235,0.10), transparent 60%)",
         }}
       />
 
-      <div className="relative mx-auto grid max-w-6xl gap-12 px-6 py-24 md:grid-cols-[1.1fr_1fr] md:items-center md:py-32">
-        <div className="fade-up">
-          <div className="card-dark inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-dark-band-ink-soft">
-            <span className="h-1.5 w-1.5 rounded-full bg-blue" />
-            Available for new builds
-          </div>
-          <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-dark-band-ink md:text-5xl lg:text-6xl">
-            We build the system behind your web, mobile, and AI product —
-            <span className="text-blue"> not just one piece of it.</span>
-          </h1>
-          <p className="mt-6 max-w-md text-base text-dark-band-ink-soft">
-            One team, one architecture, three surfaces: website, Android/iOS app,
-            and the software that ties them together — including where AI
-            actually earns its place.
-          </p>
-
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Link
-              href="/contact"
-              className="btn-primary px-6 py-3 font-mono text-[13px] uppercase tracking-wide"
+      <div className="relative mx-auto flex w-full max-w-6xl flex-col gap-5 px-6 py-6">
+        <div className="grid gap-6 md:grid-cols-[1.1fr_1fr] md:items-center">
+          <div>
+            <motion.div
+              {...rise(DELAY_BADGE)}
+              className="card-dark inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[12px] uppercase tracking-widest text-dark-band-ink-soft"
             >
-              Start a Project
-            </Link>
-            <Link
-              href="/work"
-              className="btn-outline-dark px-6 py-3 font-mono text-[13px] uppercase tracking-wide"
+              <span className="h-1.5 w-1.5 rounded-full bg-blue" />
+              Available for new builds
+            </motion.div>
+
+            <motion.h1
+              {...rise(DELAY_HEADLINE)}
+              className="mt-3 font-display text-3xl font-extrabold leading-[1.05] tracking-tight text-dark-band-ink md:text-4xl lg:text-5xl"
             >
-              View Work
-            </Link>
+              Custom Software That Solves Real Business Problems.
+            </motion.h1>
+
+            <motion.p
+              {...rise(DELAY_SUBHEAD)}
+              className="mt-3 max-w-md text-sm text-dark-band-ink-soft md:text-base"
+            >
+              From internal business systems to customer-facing platforms, we help
+              companies replace manual work with reliable software.
+            </motion.p>
+
+            <motion.div {...rise(DELAY_CTA)} className="mt-5 flex flex-wrap gap-3">
+              <Link
+                href="/start-a-project"
+                className="btn-primary px-6 py-3 font-mono text-[14px] uppercase tracking-wide"
+              >
+                Discuss Your Project
+              </Link>
+              <Link
+                href="/work"
+                className="btn-outline-dark px-6 py-3 font-mono text-[14px] uppercase tracking-wide"
+              >
+                View Our Work
+              </Link>
+            </motion.div>
+
+            <motion.div
+              {...rise(DELAY_CTA)}
+              className="mt-5 flex flex-wrap gap-x-5 gap-y-2"
+            >
+              {trustBar.map((t) => (
+                <span
+                  key={t}
+                  className="inline-flex items-center gap-1.5 font-mono text-sm uppercase tracking-wide text-dark-band-ink-soft"
+                >
+                  <Check className="h-3.5 w-3.5 text-blue" strokeWidth={2.5} />
+                  {t}
+                </span>
+              ))}
+            </motion.div>
           </div>
 
-          <div className="mt-12 grid grid-cols-3 gap-6 border-t border-white/10 pt-8">
-            <Stat value="2" label="Systems shipped & deployed" />
-            <Stat value="4-in-1" label="Web, mobile, software & AI — one team" />
-            <Stat value="Direct" label="Access to the engineer building it" />
-          </div>
+          <motion.div {...rise(DELAY_VISUAL)}>
+            <BusinessFlowVisual />
+          </motion.div>
         </div>
 
-        <SchematicDiagram />
+        <motion.div
+          {...rise(DELAY_METRICS)}
+          className="grid grid-cols-1 gap-x-6 gap-y-5 border-t border-white/10 pt-5 sm:grid-cols-2 md:grid-cols-4"
+        >
+          {metrics.map((m) => (
+            <Stat key={m.header} {...m} />
+          ))}
+        </motion.div>
       </div>
     </section>
   );
 }
 
-function Stat({ value, label }: { value: string; label: string }) {
+function Stat({ header, subtext }: { header: string; subtext: string }) {
   return (
     <div>
-      <div className="font-display text-2xl font-extrabold text-dark-band-ink md:text-3xl">
-        {value}
-      </div>
-      <div className="mt-1 font-mono text-[11px] uppercase tracking-wide text-dark-band-ink-soft">
-        {label}
-      </div>
+      <div className="font-display text-lg font-semibold text-white">{header}</div>
+      <div className="mt-1 text-sm text-zinc-400">{subtext}</div>
     </div>
-  );
-}
-
-function SchematicDiagram() {
-  return (
-    <svg
-      viewBox="0 0 480 380"
-      className="w-full max-w-md justify-self-center md:justify-self-end"
-      role="img"
-      aria-label="Diagram showing web, mobile, and software modules wired into a single deployed system"
-    >
-      <path d="M110 90 L240 190" stroke="#FF6A1A" strokeWidth="2" fill="none" className="draw-line" />
-      <path
-        d="M370 90 L240 190"
-        stroke="#FF6A1A"
-        strokeWidth="2"
-        fill="none"
-        className="draw-line"
-        style={{ animationDelay: "0.15s" }}
-      />
-      <path
-        d="M110 290 L240 190"
-        stroke="#FF6A1A"
-        strokeWidth="2"
-        fill="none"
-        className="draw-line"
-        style={{ animationDelay: "0.3s" }}
-      />
-      <path
-        d="M240 190 L240 340"
-        stroke="#FFB020"
-        strokeWidth="2"
-        fill="none"
-        className="draw-line"
-        style={{ animationDelay: "0.45s" }}
-      />
-
-      <ModuleNode x={110} y={90} label="MODULE" name="WEB" />
-      <ModuleNode x={370} y={90} label="MODULE" name="MOBILE" />
-      <ModuleNode x={110} y={290} label="MODULE" name="AI / SOFTWARE" />
-
-      <g transform="translate(240,190)">
-        <rect x="-58" y="-24" width="116" height="48" rx="8" fill="#FF6A1A" stroke="#FF6A1A" strokeWidth="1.5" />
-        <text x="0" y="-3" textAnchor="middle" fontFamily="var(--font-body)" fontSize="9" fill="#FFFFFF" letterSpacing="1">
-          DEPLOYED
-        </text>
-        <text x="0" y="13" textAnchor="middle" fontFamily="var(--font-display)" fontSize="13" fill="#FFFFFF" fontWeight="700">
-          Your system
-        </text>
-      </g>
-
-      <g transform="translate(240,340)">
-        <circle r="6" fill="#FFB020" />
-        <text x="16" y="4" fontFamily="var(--font-body)" fontSize="10" fill="#F5F6F9" opacity="0.7">
-          users
-        </text>
-      </g>
-    </svg>
-  );
-}
-
-function ModuleNode({ x, y, label, name }: { x: number; y: number; label: string; name: string }) {
-  return (
-    <g transform={`translate(${x},${y})`}>
-      <rect x="-60" y="-26" width="120" height="52" rx="8" fill="#121A30" stroke="rgba(255,255,255,0.14)" />
-      <text x="0" y="-6" textAnchor="middle" fontFamily="var(--font-body)" fontSize="8" fill="#FF6A1A" letterSpacing="1.5">
-        {label}
-      </text>
-      <text x="0" y="12" textAnchor="middle" fontFamily="var(--font-body)" fontSize="12" fill="#F5F6F9" letterSpacing="0.5">
-        {name}
-      </text>
-    </g>
   );
 }

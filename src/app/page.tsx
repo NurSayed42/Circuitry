@@ -1,10 +1,20 @@
 import Hero from "@/components/Hero";
-import ServiceGrid from "@/components/ServiceGrid";
+import ServicesShowcase from "@/components/ServicesShowcase";
+import SolutionsWeBuild from "@/components/SolutionsWeBuild";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import EngineeringStandards from "@/components/EngineeringStandards";
+import IndustriesSection from "@/components/IndustriesSection";
+import TechnologiesSection from "@/components/TechnologiesSection";
 import ProcessSection from "@/components/ProcessSection";
+import WhatYouReceive from "@/components/WhatYouReceive";
+import MeetTheTeam from "@/components/MeetTheTeam";
+import PartnerSection from "@/components/PartnerSection";
 import ProjectCard from "@/components/ProjectCard";
-import CtaBand from "@/components/CtaBand";
+import FaqSection from "@/components/FaqSection";
+import FinalCta from "@/components/FinalCta";
 import Reveal from "@/components/Reveal";
 import Link from "next/link";
+import { Lock } from "lucide-react";
 import { getFeaturedProjects } from "@/lib/sanity-projects";
 
 export default async function Home() {
@@ -14,20 +24,20 @@ export default async function Home() {
     <>
       <Hero />
 
-      <CtaBand heading="Know roughly what you need? Let's scope it." />
+      <ServicesShowcase />
 
-      <ServiceGrid />
+      <SolutionsWeBuild />
 
-      <CtaBand heading="Need one of these, or all five under one team?" />
+      <WhyChooseUs />
 
-      <ProcessSection />
+      <EngineeringStandards />
 
       <section className="mx-auto max-w-6xl px-6 py-24">
         <Reveal>
           <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-lg">
-              <div className="font-mono text-[11px] uppercase tracking-widest text-blue">
-                Case Studies
+              <div className="font-mono text-[12px] uppercase tracking-widest text-blue">
+                Featured Work
               </div>
               <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink">
                 Systems we&apos;ve actually shipped.
@@ -35,7 +45,7 @@ export default async function Home() {
             </div>
             <Link
               href="/work"
-              className="font-mono text-[13px] uppercase tracking-wide text-blue hover:underline"
+              className="font-mono text-[14px] uppercase tracking-wide text-blue hover:underline"
             >
               View all work →
             </Link>
@@ -43,7 +53,26 @@ export default async function Home() {
         </Reveal>
 
         {featured.length === 0 ? (
-          <p className="text-ink-soft">Case studies are being added — check back shortly.</p>
+          <Reveal>
+            <div className="card mx-auto max-w-xl p-10 text-center md:p-14">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-blue-soft text-blue">
+                <Lock className="h-5 w-5" strokeWidth={1.7} />
+              </div>
+              <h3 className="mt-4 font-display text-xl font-semibold text-ink">
+                Selected Internal &amp; Client Projects
+              </h3>
+              <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-ink-soft">
+                Most of our work is covered by client NDAs. Get in touch and we&apos;ll
+                walk you through case studies relevant to your industry.
+              </p>
+              <Link
+                href="/start-a-project"
+                className="mt-6 inline-block font-mono text-[13px] uppercase tracking-wide text-blue hover:underline"
+              >
+                Discuss Your Project →
+              </Link>
+            </div>
+          </Reveal>
         ) : (
           <div className="grid gap-6 md:grid-cols-3">
             {featured.map((p, i) => (
@@ -55,24 +84,21 @@ export default async function Home() {
         )}
       </section>
 
-      <CtaBand heading="Like what you see? Let's talk about yours." />
+      <IndustriesSection />
 
-      <section className="bg-dark-band py-20 text-dark-band-ink">
-        <Reveal className="mx-auto max-w-6xl px-6 text-center">
-          <h2 className="font-display text-3xl font-bold tracking-tight md:text-4xl">
-            Have a web, mobile, or AI system to build?
-          </h2>
-          <p className="mx-auto mt-4 max-w-md text-dark-band-ink-soft">
-            Tell us the scope. We&apos;ll tell you honestly what it takes to ship it.
-          </p>
-          <Link
-            href="/contact"
-            className="btn-primary mt-8 inline-block px-7 py-3 font-mono text-[13px] uppercase tracking-wide transition hover:opacity-90"
-          >
-            Start a Project
-          </Link>
-        </Reveal>
-      </section>
+      <TechnologiesSection />
+
+      <ProcessSection />
+
+      <WhatYouReceive />
+
+      <MeetTheTeam />
+
+      <PartnerSection />
+
+      <FaqSection />
+
+      <FinalCta />
     </>
   );
 }
