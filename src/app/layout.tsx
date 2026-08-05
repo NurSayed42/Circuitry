@@ -22,9 +22,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Circuitry Labs | Product Engineering Company for Custom Software & AI Solutions",
+  title: "SyntaxHubIT | Product Engineering Company for Custom Software & AI Solutions",
   description:
-    "Circuitry Labs is a product engineering company that designs, builds, and maintains custom software, AI solutions, and mobile applications for startups, growing businesses, and software partners worldwide.",
+    "SyntaxHubIT is a product engineering company that designs, builds, and maintains custom software, AI solutions, and mobile applications for startups, growing businesses, and software partners worldwide.",
 };
 
 export default function RootLayout({

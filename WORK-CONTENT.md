@@ -9,7 +9,7 @@ Source files:
 
 No page-specific `<title>`/meta description is set (this page is a client
 component, `"use client"`, so it inherits the default from `src/app/layout.tsx`:
-"Circuitry Labs — Web, Mobile & AI Systems").
+"SyntaxHubIT — Web, Mobile & AI Systems").
 
 ---
 

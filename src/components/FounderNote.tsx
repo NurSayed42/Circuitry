@@ -11,7 +11,7 @@ export default function FounderNote() {
 
           <div className="mt-5 flex flex-col gap-4 text-base leading-relaxed text-dark-band-ink-soft md:text-lg">
             <p>
-              When I started Circuitry Labs, the goal wasn&apos;t to become another
+              When I started SyntaxHubIT, the goal wasn&apos;t to become another
               software vendor.
             </p>
             <p>
@@ -33,7 +33,7 @@ export default function FounderNote() {
           <div className="mt-6 font-display text-sm font-semibold text-dark-band-ink">
             — Nur Sayed
             <span className="ml-2 font-mono text-xs font-normal uppercase tracking-wide text-dark-band-ink-soft">
-              Founder, Circuitry Labs
+              Founder, SyntaxHubIT
             </span>
           </div>
         </Reveal>

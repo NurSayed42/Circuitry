@@ -9,9 +9,9 @@ import FounderNote from "@/components/FounderNote";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "About Circuitry Labs | Founder-Led Product Engineering Company",
+  title: "About SyntaxHubIT | Founder-Led Product Engineering Company",
   description:
-    "Learn about Circuitry Labs, a founder-led product engineering company building custom software, AI-powered solutions, and modern applications for startups, growing businesses, and software companies.",
+    "Learn about SyntaxHubIT, a founder-led product engineering company building custom software, AI-powered solutions, and modern applications for startups, growing businesses, and software companies.",
 };
 
 const whyReasons = [
@@ -30,14 +30,14 @@ export default function AboutPage() {
         <Reveal>
           <div className="font-mono text-[12px] uppercase tracking-widest text-blue">About</div>
           <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-ink">
-            About Circuitry Labs
+            About SyntaxHubIT
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft">
-            Circuitry Labs is a founder-led product engineering company based in
+            SyntaxHubIT is a founder-led product engineering company based in
             Bangladesh.
           </p>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft">
-            We started Circuitry Labs after working on production software projects
+            We started SyntaxHubIT after working on production software projects
             and seeing how many businesses struggle with software that becomes
             difficult to maintain, expensive to extend, or disconnected from how their
             teams actually work.
@@ -58,8 +58,8 @@ export default function AboutPage() {
       <WhoWeHelp />
 
       <WhyChooseUs
-        eyebrow="Why Circuitry Labs"
-        heading="Why companies work with Circuitry Labs."
+        eyebrow="Why SyntaxHubIT"
+        heading="Why companies work with SyntaxHubIT."
         reasons={whyReasons}
       />
 

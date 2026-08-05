@@ -3,7 +3,7 @@ import Reveal from "@/components/Reveal";
 import ProductCard, { type Product } from "@/components/ProductCard";
 
 export const metadata: Metadata = {
-  title: "Product Showcase — Circuitry Labs",
+  title: "Product Showcase — SyntaxHubIT",
   description:
     "A demo grid of SaaS product cards with a custom cursor, 3D tilt, and staged hover reveals.",
 };

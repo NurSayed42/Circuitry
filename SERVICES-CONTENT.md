@@ -5,7 +5,7 @@ capability chips (instead of a flat list), modal field labels softened
 ("Typical Timeline" → "Typical Delivery Range", "Best For" → "Common Use
 Cases"), the Engineering Standards / Technologies / Process sections
 de-duplicated from the homepage (condensed or link-out instead of a full
-repeat), and the "Why Companies Choose Circuitry Labs" comparison table
+repeat), and the "Why Companies Choose SyntaxHubIT" comparison table
 removed entirely. Supersedes the previous version of this file.
 
 Source files:
@@ -27,7 +27,7 @@ Source files:
 
 ## Browser tab (metadata)
 
-- **Title:** Custom Software Development Services — Circuitry Labs
+- **Title:** Custom Software Development Services — SyntaxHubIT
 - **Meta description:** Custom software development, AI solutions, mobile app development, and backend engineering for startups, growing businesses, and software partners.
 
 ---
@@ -232,7 +232,7 @@ closing with one CTA for the whole modal: **Discuss a Similar Project** (→ `/s
 
 - **Capabilities restructured:** each service's capability chips now render in labeled groups (e.g. Business Systems / Customer Experience / Internal Operations) instead of one flat, randomly-ordered list — same underlying items, better scanability.
 - **Modal field labels softened:** "Typical Timeline" → "Typical Delivery Range"; "Best For" → "Common Use Cases" (reads as expectation-setting, not a firm promise).
-- **Comparison table removed:** the "Why Companies Choose Circuitry Labs" section (Circuitry Labs vs. Freelancers/Offshore Agencies/Hiring Internally) has been taken off the page entirely, along with its `ComparisonSection.tsx` component.
+- **Comparison table removed:** the "Why Companies Choose SyntaxHubIT" section (SyntaxHubIT vs. Freelancers/Offshore Agencies/Hiring Internally) has been taken off the page entirely, along with its `ComparisonSection.tsx` component.
 - **De-duplicated from the homepage:**
   - Engineering Standards → condensed one-liner + link to `/#engineering-standards`.
   - Technologies → condensed single-row icon strip instead of the full grid.

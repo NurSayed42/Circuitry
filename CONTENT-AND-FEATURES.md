@@ -1,4 +1,4 @@
-# Circuitry Labs — সব কনটেন্ট ও ফিচার (এক নজরে লিস্ট)
+# SyntaxHubIT — সব কনটেন্ট ও ফিচার (এক নজরে লিস্ট)
 
 এই ফাইলে দুইটা অংশ: **(A) সাইটের সব আসল কনটেন্ট/কপি** (কোথায় কী লেখা আছে) এবং **(B) সব ফিচার/ফাংশনালিটি** (সাইট কী কী করতে পারে)। টেকনিক্যাল আর্কিটেকচার ডিটেইলের জন্য `README.md` দেখুন।
 
@@ -7,12 +7,12 @@
 # A. কনটেন্ট (সব আসল লেখা/কপি, পেজ-বাই-পেজ)
 
 ## কোম্পানি বেসিক ইনফো
-- নাম: **Circuitry Labs**
+- নাম: **SyntaxHubIT**
 - ট্যাগলাইন: "Web, mobile & AI systems — designed, built, and shipped."
-- Email: hello@circuitrylabs.com
+- Email: hello@syntaxhubit.com
 - Phone: +880 1XXX-XXXXXX *(এখনো প্লেসহোল্ডার, রিয়েল নাম্বার বসানো হয়নি)*
 - লোকেশন: Dhaka, Bangladesh
-- সাইট টাইটেল (browser tab): "Circuitry Labs — Web, Mobile & AI Systems"
+- সাইট টাইটেল (browser tab): "SyntaxHubIT — Web, Mobile & AI Systems"
 - Meta description: "We design and build web platforms, Android & iOS apps, and AI-enabled software systems — end to end, from architecture to deployment."
 
 ## Header (নেভিগেশন)
@@ -135,7 +135,7 @@
 
 ## `/about` পেজ
 - হেডিং: "A small team that ships whole systems."
-- বিবরণ প্যারা ১: "Circuitry Labs is a lean development studio based in Dhaka, Bangladesh. We take a project from architecture through to a deployed website, mobile app, or piece of software — and the AI features that genuinely belong in it, rather than bolted on for a pitch deck."
+- বিবরণ প্যারা ১: "SyntaxHubIT is a lean development studio based in Dhaka, Bangladesh. We take a project from architecture through to a deployed website, mobile app, or piece of software — and the AI features that genuinely belong in it, rather than bolted on for a pitch deck."
 - বিবরণ প্যারা ২: "Staying small is deliberate. There's no account manager between you and the people writing the code — you talk directly to whoever is building your system, every week, for the life of the project."
 - **টিম (৩ রোল):**
   1. Founder & Full-Stack / AI Engineer — "Architecture, backend systems (Spring Boot), AI integration, delivery."
@@ -145,14 +145,14 @@
 
 ## `/contact` পেজ
 - হেডিং: "Get in touch."
-- ইন্ট্রো: "Reply within 1–2 business days. Or reach us directly at hello@circuitrylabs.com. Have a project in mind? Start a project instead."
+- ইন্ট্রো: "Reply within 1–2 business days. Or reach us directly at hello@syntaxhubit.com. Have a project in mind? Start a project instead."
 - ফর্ম ফিল্ড: Name, Email, Message
 - সফল সাবমিশনে: "Message sent." / "Thanks — we'll get back to you at the email you gave us."
 - বাটন: "Send message" (লোডিং অবস্থায়: "Sending…")
 
 ## `/start-a-project` পেজ
 - হেডিং: "Tell us what you're building."
-- ইন্ট্রো: "Reply within 1–2 business days. Or reach us directly at hello@circuitrylabs.com. Just have a quick question? Contact us instead."
+- ইন্ট্রো: "Reply within 1–2 business days. Or reach us directly at hello@syntaxhubit.com. Just have a quick question? Contact us instead."
 - ফর্ম ফিল্ড:
   - Name, Email (required)
   - Company (optional)
@@ -175,7 +175,7 @@
 
 ## Footer
 - কলাম: Company (About/Work/Contact লিংক), Services (site.ts থেকে ডাইনামিক লিস্ট), Contact (email/phone/location)
-- কপিরাইট: "© [বছর] Circuitry Labs. All systems operational."
+- কপিরাইট: "© [বছর] SyntaxHubIT. All systems operational."
 
 ## Sanity-নির্ভর কনটেন্ট (CMS থেকে আসে, কোডে hardcode না)
 প্রতিটা প্রজেক্ট/কেস-স্টাডির জন্য এডিটর যা যা বসাতে পারেন:

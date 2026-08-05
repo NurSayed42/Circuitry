@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicesClient from "@/components/ServicesClient";
 
 export const metadata: Metadata = {
-  title: "Custom Software Development Services — Circuitry Labs",
+  title: "Custom Software Development Services — SyntaxHubIT",
   description:
     "Custom software development, AI solutions, mobile app development, and backend engineering for startups, growing businesses, and software partners.",
 };

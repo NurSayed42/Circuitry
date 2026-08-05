@@ -2,7 +2,7 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 
 export default function PartnerSection({
-  eyebrow = "Partner With Circuitry Labs",
+  eyebrow = "Partner With SyntaxHubIT",
   heading = "Need a reliable engineering partner?",
   description = "We work with agencies and software companies as an extension of their engineering team, through white-label and subcontracting partnerships.",
   ctaLabel = "Talk About Partnering",

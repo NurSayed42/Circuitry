@@ -24,14 +24,14 @@ Source files:
 
 ## Browser tab (metadata)
 
-- **Title:** Circuitry Labs | Product Engineering Company for Custom Software & AI Solutions
-- **Meta description:** Circuitry Labs is a product engineering company that designs, builds, and maintains custom software, AI solutions, and mobile applications for startups, growing businesses, and software partners worldwide.
+- **Title:** SyntaxHubIT | Product Engineering Company for Custom Software & AI Solutions
+- **Meta description:** SyntaxHubIT is a product engineering company that designs, builds, and maintains custom software, AI solutions, and mobile applications for startups, growing businesses, and software partners worldwide.
 
 ---
 
 ## Header (sticky, all pages)
 
-- Logo/site name: **Circuitry Labs**
+- Logo/site name: **SyntaxHubIT**
 - Nav links: Services · Work · About · Contact
 - Nav CTA button: **Discuss Your Project**
 
@@ -81,9 +81,9 @@ A vertical flow of 4 connected cards: **Business → Software → Automation →
 
 ---
 
-## 4. "Why Circuitry Labs"
+## 4. "Why SyntaxHubIT"
 
-- Eyebrow: "Why Circuitry Labs"
+- Eyebrow: "Why SyntaxHubIT"
 - Heading: "Why companies work with us."
 - Six items (checkmarked): You'll always work directly with engineers · Direct communication · Clean architecture · Documentation included · Source code ownership · Long-term partnership
 
@@ -176,9 +176,9 @@ A vertical flow of 4 connected cards: **Business → Software → Automation →
 
 ---
 
-## 12. "Partner With Circuitry Labs"
+## 12. "Partner With SyntaxHubIT"
 
-- Eyebrow: "Partner With Circuitry Labs"
+- Eyebrow: "Partner With SyntaxHubIT"
 - Heading: "Need a reliable engineering partner?"
 - Subtext: "We work with agencies and software companies as an extension of their engineering team, through white-label and subcontracting partnerships."
 - CTA button: **Talk About Partnering** (links to `/contact`)
@@ -222,21 +222,21 @@ A vertical flow of 4 connected cards: **Business → Software → Automation →
 - Heading: "Let's Discuss Your Project"
 - Subtext: "Book a 30-minute discovery session. We'll go through your project scope and lay out a clear plan to build it."
 - Primary CTA button: **Book a Discovery Session** (links to `/start-a-project`)
-- Secondary text link: **Email Us Directly** (mailto: hello@circuitrylabs.com)
+- Secondary text link: **Email Us Directly** (mailto: hello@syntaxhubit.com)
 
 ---
 
 ## Footer (all pages)
 
-- Site name: **Circuitry Labs**
+- Site name: **SyntaxHubIT**
 - Tagline: "Web, mobile & AI systems — designed, built, and shipped."
 - **Company** column: About · Work · Contact
 - **Services** column (links to `/services`, titles pulled from the shared `services` data): Custom Web Applications · Mobile App Development · AI Solutions & Business Automation · Backend Engineering & Cloud Infrastructure
 - **Contact** column:
-  - Email: hello@circuitrylabs.com
+  - Email: hello@syntaxhubit.com
   - Location: Dhaka, Bangladesh
   - *(placeholder phone number removed — no longer shown)*
-- Bottom bar: "© [current year] Circuitry Labs. Building reliable software for modern businesses." / "Business-first software engineering. Built in Bangladesh."
+- Bottom bar: "© [current year] SyntaxHubIT. Building reliable software for modern businesses." / "Business-first software engineering. Built in Bangladesh."
 
 ---
 
@@ -244,7 +244,7 @@ A vertical flow of 4 connected cards: **Business → Software → Automation →
 
 - **Hero:** headline and subheadline rewritten to be buyer-outcome-focused rather than generic; trust bar's "Security-First Development" swapped for "Fixed Scope & Milestones" (security is assumed by buyers; predictable delivery sells harder).
 - **Solutions We Build:** cut from 11 tiles to 8 (dropped Internal Business Systems, Learning Management Platform, Healthcare Platform; a few tiles shortened — "Booking Platform"→"Booking", "Inventory Management"→"Inventory", "Business Dashboard"→"Dashboard").
-- **Why Circuitry Labs:** "Founder-led engineering team" → "You'll always work directly with engineers" (less generic-agency-sounding).
+- **Why SyntaxHubIT:** "Founder-led engineering team" → "You'll always work directly with engineers" (less generic-agency-sounding).
 - **Engineering Standards:** flat 9-item list regrouped into 3 labeled categories (Code Quality / Security / Delivery); also gained `id="engineering-standards"` so the Services page can deep-link to it, and an optional condensed variant (used on the Services page, not here).
 - **Featured Work fallback:** replaced the 5 specific-but-unverified project names (which read as fabricated) with a single honest "Selected Internal & Client Projects — most of our work is under NDA" message and a CTA.
 - **Industries:** re-added to the homepage (was removed earlier, kept in code unused) as "Recent Work Across Industries" — icon-only tiles, no prose; industry list also updated (Retail/Finance → Banking/SaaS).

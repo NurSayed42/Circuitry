@@ -11,7 +11,7 @@ const defaultReasons = [
 ];
 
 export default function WhyChooseUs({
-  eyebrow = "Why Circuitry Labs",
+  eyebrow = "Why SyntaxHubIT",
   heading = "Why companies work with us.",
   reasons = defaultReasons,
 }: {

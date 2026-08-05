@@ -1,7 +1,7 @@
 # Product Showcase page (`http://localhost:3000/showcase`) — Full Content Inventory
 
 Source file: `src/app/showcase/page.tsx` (all content is hardcoded in this
-one file — 6 fictional demo products, not real Circuitry Labs clients/products).
+one file — 6 fictional demo products, not real SyntaxHubIT clients/products).
 
 **Note:** This page isn't linked from the Header or Footer nav — it reads as
 a component/interaction demo (custom cursor + 3D tilt cards), not a page a
@@ -11,7 +11,7 @@ visitor would organically reach.
 
 ## Browser tab (metadata)
 
-- **Title:** Product Showcase — Circuitry Labs
+- **Title:** Product Showcase — SyntaxHubIT
 - **Meta description:** A demo grid of SaaS product cards with a custom cursor, 3D tilt, and staged hover reveals.
 
 ---

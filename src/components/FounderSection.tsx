@@ -27,7 +27,7 @@ export default function FounderSection() {
               </div>
 
               <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-soft">
-                Nur Sayed founded Circuitry Labs after years of building and maintaining
+                Nur Sayed founded SyntaxHubIT after years of building and maintaining
                 production software, and watching too many businesses get stuck with
                 systems that were hard to extend, harder to hand off, and never quite
                 built for what came after launch. That experience shaped how Circuitry

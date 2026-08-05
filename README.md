@@ -1,4 +1,4 @@
-# Circuitry Labs — Company Portfolio
+# SyntaxHubIT — Company Portfolio
 
 Next.js 16 (App Router) দিয়ে বানানো একটা full company-portfolio website। Frontend + backend API রুট + CMS (Sanity) — সব একই প্রজেক্টে। নিচে পুরো সিস্টেমের **A2Z ফিচার, ফাংশনালিটি ও কনটেন্ট** ফাইল-বাই-ফাইল ধরে লেখা হলো, যাতে কিছু বাদ না যায়।
 
@@ -227,7 +227,7 @@ name, email (required), source (general/project), service, company, budget, time
 
 পুরো সাইটের প্রায় সব copy/কনটেন্ট এই একটা ফাইলে কেন্দ্রীভূত:
 
-- **`site`** — কোম্পানির বেসিক ইনফো: name (Circuitry Labs), tagline, email (`hello@circuitrylabs.com`), phone (placeholder `+880 1XXX-XXXXXX` — **এখনো বসানো হয়নি, বসাতে হবে**), location (Dhaka, Bangladesh)
+- **`site`** — কোম্পানির বেসিক ইনফো: name (SyntaxHubIT), tagline, email (`hello@syntaxhubit.com`), phone (placeholder `+880 1XXX-XXXXXX` — **এখনো বসানো হয়নি, বসাতে হবে**), location (Dhaka, Bangladesh)
 - **`services`** — ৫টা সার্ভিস, প্রতিটায় title/description/stack/৩টা করে problem-solution case (উপরে বিস্তারিত)
 - **`scopeCards`** — হোমপেজের ৪-কার্ড scoping গ্রিডের কনটেন্ট (Web/Mobile/AI/Architecture ট্যাগ, শিরোনাম, বিবরণ)
 - **`faqs`** — ৩টা প্রশ্ন-উত্তর (multi-surface শুরু করা যায় কিনা, কমিউনিকেশন কেমন হবে, টাইমলাইন কত)

@@ -1,7 +1,7 @@
 export const site = {
-  name: "Circuitry Labs",
+  name: "SyntaxHubIT",
   tagline: "Web, mobile & AI systems — designed, built, and shipped.",
-  email: "hello@circuitrylabs.com",
+  email: "hello@syntaxhubit.com",
   location: "Dhaka, Bangladesh",
 };
 

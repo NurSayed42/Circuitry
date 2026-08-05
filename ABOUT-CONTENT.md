@@ -2,7 +2,7 @@
 
 **Updated** — full rewrite: founder-led story instead of a generic studio
 description, a "Meet the Founder" bio section, Engineering Principles, a
-4-card "How We Work", reused "Who We Help" / "Why Circuitry Labs" sections,
+4-card "How We Work", reused "Who We Help" / "Why SyntaxHubIT" sections,
 a founder's note, and a closing CTA. The old "Mission" block and the 3-person
 "The team" grid have been removed entirely. Supersedes the previous version
 of this file.
@@ -21,17 +21,17 @@ Source files:
 
 ## Browser tab (metadata)
 
-- **Title:** About Circuitry Labs | Founder-Led Product Engineering Company
-- **Meta description:** Learn about Circuitry Labs, a founder-led product engineering company building custom software, AI-powered solutions, and modern applications for startups, growing businesses, and software companies.
+- **Title:** About SyntaxHubIT | Founder-Led Product Engineering Company
+- **Meta description:** Learn about SyntaxHubIT, a founder-led product engineering company building custom software, AI-powered solutions, and modern applications for startups, growing businesses, and software companies.
 
 ---
 
 ## 1. Intro
 
 - Eyebrow: "About"
-- Heading (H1): "About Circuitry Labs"
-- Paragraph 1: "Circuitry Labs is a founder-led product engineering company based in Bangladesh."
-- Paragraph 2: "We started Circuitry Labs after working on production software projects and seeing how many businesses struggle with software that becomes difficult to maintain, expensive to extend, or disconnected from how their teams actually work."
+- Heading (H1): "About SyntaxHubIT"
+- Paragraph 1: "SyntaxHubIT is a founder-led product engineering company based in Bangladesh."
+- Paragraph 2: "We started SyntaxHubIT after working on production software projects and seeing how many businesses struggle with software that becomes difficult to maintain, expensive to extend, or disconnected from how their teams actually work."
 - Paragraph 3: "Our goal is simple: build software that's reliable today and maintainable years from now."
 
 ---
@@ -42,7 +42,7 @@ Source files:
 - Avatar: initials placeholder ("NS") — no photo asset available, not faked
 - Name: **Nur Sayed**
 - Title: "Founder & Product Engineer"
-- Bio: "Nur Sayed founded Circuitry Labs after years of building and maintaining production software, and watching too many businesses get stuck with systems that were hard to extend, harder to hand off, and never quite built for what came after launch. That experience shaped how Circuitry Labs works today: fewer handoffs, more direct communication, and software that's built to be maintained, not just shipped. Every engagement is treated as a long-term engineering relationship rather than a one-off delivery — clean architecture, real documentation, and a team that's still around after the invoice is paid."
+- Bio: "Nur Sayed founded SyntaxHubIT after years of building and maintaining production software, and watching too many businesses get stuck with systems that were hard to extend, harder to hand off, and never quite built for what came after launch. That experience shaped how SyntaxHubIT works today: fewer handoffs, more direct communication, and software that's built to be maintained, not just shipped. Every engagement is treated as a long-term engineering relationship rather than a one-off delivery — clean architecture, real documentation, and a team that's still around after the invoice is paid."
 - Focus tags: Product Engineering · Enterprise Software · AI Systems · Production Delivery
 - Selected Recognition: "Startup & Scaleup Program — Accelerating Bangladesh (2025)"
 
@@ -84,12 +84,12 @@ Source files:
 
 ---
 
-## 6. "Why Circuitry Labs"
+## 6. "Why SyntaxHubIT"
 
 *(Reused component, different content from the homepage's version of this section.)*
 
-- Eyebrow: "Why Circuitry Labs"
-- Heading: "Why companies work with Circuitry Labs."
+- Eyebrow: "Why SyntaxHubIT"
+- Heading: "Why companies work with SyntaxHubIT."
 - Six items (checkmarked): Founder-led Delivery · Documentation Included · Source Code Ownership · Long-Term Support · Direct Engineer Access · Engineering Standards
 
 ---
@@ -98,11 +98,11 @@ Source files:
 
 - Eyebrow: "A Note From the Founder"
 - Body:
-  - "When I started Circuitry Labs, the goal wasn't to become another software vendor."
+  - "When I started SyntaxHubIT, the goal wasn't to become another software vendor."
   - "The goal was to build software that businesses could confidently rely on for years — not just until the first launch."
   - "Every project we take on is approached as a long-term engineering partnership, with a focus on maintainability, transparency, and solving real operational problems."
   - "If you're looking for engineers who care as much about the long-term success of your product as the initial release, we'd love to talk."
-- Signature: "— Nur Sayed, Founder, Circuitry Labs"
+- Signature: "— Nur Sayed, Founder, SyntaxHubIT"
 
 ---
 
@@ -117,5 +117,5 @@ Source files:
 
 - **Removed entirely:** the generic "software engineering studio" description, the standalone "Mission" card, and the 3-person "The team" grid (headcount is no longer exposed on this page either, consistent with the homepage's "Meet the Team" → "Engineering Team" rework).
 - **Added:** a founder-led origin story in the intro, a full "Meet the Founder" bio section, "Our Engineering Principles" (6 cards), a 4-card "How We Work" (replacing a paragraph), a founder's closing note, and a dedicated CTA band.
-- **Reused, not duplicated:** "Who We Help" (same component as Services) and "Why Circuitry Labs" (same component as the homepage, now prop-driven so it can show different reasons/heading per page).
+- **Reused, not duplicated:** "Who We Help" (same component as Services) and "Why SyntaxHubIT" (same component as the homepage, now prop-driven so it can show different reasons/heading per page).
 - **Metadata added:** this page previously had no page-specific `<title>`/meta description (it inherited the site default); it now has its own.

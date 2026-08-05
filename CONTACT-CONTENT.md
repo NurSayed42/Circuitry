@@ -1,7 +1,7 @@
 # Contact page (`http://localhost:3000/contact`) — Full Content Inventory
 
 Source file: `src/app/contact/page.tsx`
-Uses `site.email` ("hello@circuitrylabs.com") from `src/lib/site.ts`.
+Uses `site.email` ("hello@syntaxhubit.com") from `src/lib/site.ts`.
 
 No page-specific `<title>`/meta description is set — inherits the default
 from `src/app/layout.tsx`.
@@ -12,7 +12,7 @@ from `src/app/layout.tsx`.
 
 - Eyebrow: "Contact"
 - Heading: "Get in touch."
-- Subtext: "Usually responds within 24 business hours. Free consultation available, NDA available upon request. Or reach us directly at hello@circuitrylabs.com. Have a project in mind? Start a project instead." (email is a `mailto:` link, "Start a project" links to `/start-a-project`)
+- Subtext: "Usually responds within 24 business hours. Free consultation available, NDA available upon request. Or reach us directly at hello@syntaxhubit.com. Have a project in mind? Start a project instead." (email is a `mailto:` link, "Start a project" links to `/start-a-project`)
 
 ## Form fields (in order)
 

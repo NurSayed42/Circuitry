@@ -9,7 +9,7 @@ Source files:
 
 ## Browser tab (metadata)
 
-- **Title:** Start a Project — Circuitry Labs
+- **Title:** Start a Project — SyntaxHubIT
 - **Meta description:** Tell us what you're building — service, budget, and timeline — and we'll reply within 1–2 business days with what it actually takes to ship it.
 
 ---
@@ -18,7 +18,7 @@ Source files:
 
 - Eyebrow: "Start a Project"
 - Heading: "Tell us what you're building."
-- Subtext: "Reply within 1–2 business days. Or reach us directly at hello@circuitrylabs.com. Just have a quick question? Contact us instead." (the email and "Contact us" are links — email is `mailto:`, "Contact us" links to `/contact`)
+- Subtext: "Reply within 1–2 business days. Or reach us directly at hello@syntaxhubit.com. Just have a quick question? Contact us instead." (the email and "Contact us" are links — email is `mailto:`, "Contact us" links to `/contact`)
 
 ## Form fields (in order)
 
