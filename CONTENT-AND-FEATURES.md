@@ -21,105 +21,131 @@
 
 ## Homepage (`/`)
 
-**Hero সেকশন:**
-- ব্যাজ: "Available for new builds"
-- হেডলাইন: "Enterprise Software Engineering & Scalable Infrastructure."
-- সাব-হেডলাইন: "We build custom software platforms, backend architectures, and cloud infrastructure engineered for extreme concurrency and rock-solid reliability."
-- CTA বাটন ১: "Schedule a Discovery Call"
-- CTA বাটন ২: "Explore Services"
-- ৪টা মেট্রিক স্ট্যাট:
-  1. **Enterprise-Grade Systems** — "2 Live Enterprise Platforms & 2 Scalable MVPs Deployed"
-  2. **End-to-End Architecture** — "Web, Mobile, Core Backend & AI Infrastructure"
-  3. **100% Direct Access** — "Direct collaboration with senior system engineers"
-  4. **Predictable Delivery** — "Fixed scope & transparent milestones before writing code"
-- Architecture ডায়াগ্রাম নোড: Web Dashboard, Native Mobile, Custom AI Pipeline, Database — কেন্দ্রে "Core / System Infrastructure", স্ট্যাটাস ব্যাজ: "Data Sync Active"
+*(দ্বিতীয় এন্টারপ্রাইজ-B2B পজিশনিং পাস — বায়ার-প্রশ্নের ক্রম অনুযায়ী ৯টা সেকশন, প্রতিটা ঠিক একটা প্রশ্নের উত্তর দেয়: কী বানাও → আমার দরকার মতো বানাতে পারো কিনা → একই রকম সিস্টেম আগে বানিয়েছো কিনা → কেন বিশ্বাস করব → কীভাবে ইঞ্জিনিয়ার করো → ডেলিভারি কীভাবে চলে → পরের ধাপ কী। আগের পাসের "Business Problems We Solve" ফিরিয়ে "What We Build" ক্যাপাবিলিটি-কার্ডে আনা হয়েছে; প্রুফ এখন Featured Systems সেকশন বহন করে। Engineering Team ও Partner সেকশন হোমপেজ থেকে সরানো হয়েছে।)*
 
-**"What We Build" সেকশন (৩ কার্ড):**
-1. **Custom Software** — "Scalable web, mobile & enterprise applications."
-2. **Cloud & Architecture** — "Microservices, API gateways & cloud infrastructure."
-3. **AI & Automation** — "LLM pipelines, RAG systems & agentic workflows."
+**Hero সেকশন** *(তৃতীয় পাস — শুধু Hero রিফ্যাক্টর করা হয়েছে: নতুন ব্যাজ/হেডলাইন/কপি, CTA রিনেম, ট্রাস্ট বার চেকমার্ক থেকে কম্প্যাক্ট পিলে বদলানো, নিচের ৪-কলাম স্ট্যাট রো সম্পূর্ণ সরানো হয়েছে, আর্কিটেকচার ভিজ্যুয়াল জেনেরিক লেয়ার্ড ডায়াগ্রামে বদলানো — কোনো নির্দিষ্ট ডেটাবেস/ফ্রেমওয়ার্ক নাম নেই):*
+- ব্যাজ: "Enterprise Software Engineering & AI Solutions"
+- হেডলাইন: "Enterprise Software & AI Solutions Built Around Your Business."
+- সাব-টেক্সট (width-limited): "We design and build custom software, secure web platforms, mobile applications, and AI-powered solutions tailored to your business goals—not off-the-shelf products."
+- CTA বাটন ১: "Start Your Project" (লিংক `/start-a-project`)
+- CTA বাটন ২: "Explore Our Work" (লিংক `/work`)
+- ট্রাস্ট স্ট্রিপ (কম্প্যাক্ট পিল, আইকন ছাড়া, CTA-এর নিচে একই ব্লকে): Source Code Ownership · Direct Engineer Access · Fixed Scope & Milestones · Post-Launch Support
+- ডান পাশে `ArchitectureVisual`, উপরে "System Architecture" লেবেল + একটা HUD status রো (**Core Systems Live** সবুজ ডট, **Low-Latency Routing** পালসিং নীল ডট, **Encrypted Data Flow** সায়ান ডট — ইচ্ছাকৃতভাবে non-numeric, কোনো বানানো uptime/latency % নেই, সাইটের no-fabricated-metrics রুল মেনে) — জেনেরিক লেয়ার্ড ডায়াগ্রাম: **Web Apps** + **Mobile Apps** → **API Gateway** (cyan glow) → **Business Services** + **AI Services** (electric-blue glow) → **Data Layer** (indigo glow) → **Cloud Infrastructure**।
+- *(চতুর্থ পাস — সম্পূর্ণ 3D আইসোমেট্রিক গ্লাসমরফিক রিডিজাইন, Vercel/Stripe/Linear-স্টাইল ইনস্পায়ার্ড):* কার্ড dark glassmorphism (bg-zinc-950/70, backdrop-blur-xl), প্রতিটা নোডে ব্লার করা কালারড নিয়ন গ্লো, hover করলে বর্ডার + গ্লো উজ্জ্বল হয়, মাউস-মুভমেন্টে সাবটল ইন্টারেক্টিভ 3D টিল্ট (perspective 1200px, base rotateX 20°/rotateZ -10°/rotateY 5°)। কানেক্টর লাইন এখন অ্যানিমেটেড SVG "লেজার বিম" — cyan→blue→indigo গ্র্যাডিয়েন্ট স্ট্রোক, ছোট গ্লোয়িং পালস প্রতিটা পাথ বরাবর কন্টিনিউয়াসলি ভ্রমণ করে। `prefers-reduced-motion`-এ সব অ্যানিমেশন বন্ধ হয়ে যায় (এলিমেন্ট presence পরিবর্তন না করে, শুধু motion values বদলে — hydration mismatch এড়াতে)।
+- **সরানো হয়েছে:** নিচের ৪-কলাম স্ট্যাট রো (Direct Engineer Collaboration, Enterprise Engineering Practices, Documentation Included, Long-Term Maintenance Available) — এই ধরনের ট্রাস্ট কনটেন্ট এখন Hero-র বাইরে (Why Businesses Choose Us সেকশনে) থাকা উচিত, Hero-তে না।
 
-**"Project Scoping" সেকশন (৪ কার্ড):**
-- হেডিং: "Know What You Need? Let's Scope Your Platform."
-- সাব-টেক্সট: "Select the components your project requires, or let us build the entire unified ecosystem for you."
-1. **01 / WEB — Unified Web Platform** — "High-speed, SEO-optimized web applications built for extreme concurrency, enterprise security, and seamless API integration."
-2. **02 / MOBILE — iOS & Android Ecosystems** — "Performance-driven mobile applications built with unified state management and real-time backend sync."
-3. **03 / AI & AUTOMATION — Custom AI Integration** — "Functional LLM pipelines, RAG systems, and automated agentic workflows designed to solve actual operational bottlenecks."
-4. **04 / CORE ARCHITECTURE — Enterprise Backend Systems** — "Scalable API infrastructure, database architectures, and cloud deployments engineered for maximum reliability and 99.9% uptime."
-- নিচের CTA: "Need just one of these services, or all of them under a single engineering team?" → বাটন: "Start a Project"
+**"What We Build" সেকশন** *(আগের "Business Problems We Solve" থেকে ফিরিয়ে আনা — সিম্পল ক্যাপাবিলিটি কার্ড, প্রুফের কাজ এখন Featured Systems করে):*
+- আইব্রো: "What We Build"
+- হেডিং: "Software built around your business, not the other way around."
+- ৪টা কার্ড — টাইটেল, এক-লাইন বিবরণ, "Learn more →" লিংক (সবগুলো `/services`-এ যায়):
+  1. **Enterprise Software** — "Internal systems and business platforms built around how your team actually works."
+  2. **Web Applications** — "Fast, reliable web platforms and customer portals that scale with your traffic."
+  3. **Mobile Applications** — "iOS and Android apps built on one codebase, synced with your backend in real time."
+  4. **AI Solutions** — "Assistants and workflow automation that take repetitive manual work off your team's plate."
 
-**"Our Process" সেকশন (৪ ধাপ):**
-- হেডিং: "How We Build Enterprise-Grade Systems Without Chaos."
-- সাব-টেক্সট: "A structured 4-step engineering approach designed to take your web, mobile, and AI vision from blueprint to production seamlessly."
-1. **01 / ARCHITECTURE & SCOPING — Blueprint & System Mapping** — "We map out your full operational requirements and design a unified backend architecture before writing a single line of code—eliminating scope creep and wasted budgets."
-2. **02 / UNIFIED ENGINEERING — Parallel Engineering** — "Web applications, native mobile apps, and AI workflows are built simultaneously under a single data protocol, ensuring flawless integration across all user touchpoints."
-3. **03 / QA & SECURITY AUDIT — Production Testing & Security** — "Every component undergoes automated testing, vulnerability checks, and live sprint demonstrations to ensure enterprise-grade stability and zero launch-day surprises."
-4. **04 / DEPLOYMENT & SCALING — Seamless Deployment & Support** — "We handle end-to-end cloud infrastructure setup, launch execution, and post-deployment monitoring so your platform scales effortlessly as users grow."
+**"Featured Systems" সেকশন** *(পুরনো "Featured Work" থেকে রিনেমড, ফলব্যাক কার্ড রিডিজাইন):*
+- আইব্রো: "Featured Systems" / লিংক: "View all work →"
+- Sanity-তে ফিচার্ড প্রজেক্ট থাকলে: হেডিং "Systems we've actually shipped.", সর্বোচ্চ ৩টা ফিচার্ড প্রজেক্ট (কনটেন্ট Sanity-নির্ভর, hardcode না)
+- **খালি থাকলে (রিডিজাইনড ফলব্যাক)** — হেডিং "The kind of systems we build." + সাব-টেক্সট "Representative engineering scenarios — specific client work is under NDA." + ৩টা পোর্টফোলিও-স্টাইল কার্ড (Project Title, Industry ট্যাগ, Overview, কমপ্যাক্ট "Architecture Preview" আইকন রো [Client → Service → Data], টেক-স্ট্যাক ট্যাগ, "View Case Study →" লিংক `/work`-এ) — `site.ts`-এর রিয়েল কনটেন্ট থেকে, কোনো বানানো ক্লায়েন্ট-ওয়ার্ক না:
+  1. **B2B Client Portal** (B2B SaaS) — কনকারেন্ট লগইন লোডে পারফরম্যান্স না কমার মতো ব্যাকএন্ড আর্কিটেকচার। স্ট্যাক: Next.js · React · Node.js
+  2. **AI Support Assistant** (Healthcare & Support Teams) — ইন্টারনাল ডকুমেন্টেশনে ট্রেইনড AI অ্যাসিস্ট্যান্ট, রিপিটেটিভ প্রশ্ন অটোমেটিক রেজলভ করে। স্ট্যাক: OpenAI · Anthropic Claude · DeepSeek
+  3. **High-Availability Commerce Backend** (E-commerce & High-Traffic Platforms) — পিক-ট্রাফিক স্পাইকেও আপ থাকার মতো লোড-টেস্টেড ব্যাকএন্ড। স্ট্যাক: Spring Boot · Microservices · MySQL
 
-**Case Studies সেকশন:**
-- হেডিং: "Systems we've actually shipped." + "View all work →" লিংক
-- Sanity থেকে সর্বোচ্চ ৩টা ফিচার্ড প্রজেক্ট দেখায় (কনটেন্ট Sanity-নির্ভর, hardcode না)
-- খালি থাকলে: "Case studies are being added — check back shortly."
+**"Why Businesses Choose Us" সেকশন** *(রিনেমড, স্ট্যান্ডার্ডস সাব-গ্রুপ সরানো হয়েছে — সেই কনটেন্ট এখন নতুন Engineering Approach সেকশনে):*
+- আইব্রো: "Why Businesses Choose Us"
+- হেডিং: "Built to earn trust, not just close deals."
+- ৬টা চেকমার্ক আইটেম (রিওয়ার্ডেড): Business-first engineering · Transparent collaboration · Long-term maintainability · Production-ready delivery · Full source code ownership · Direct communication
+- "Every Engagement Includes" চিপ রো: Complete Source Code · Technical Documentation · 30–90 Day Warranty · Maintenance Options
 
-**FAQ সেকশন:**
-- হেডিং: "Frequently Asked Questions"
-- সাব-টেক্সট: "Everything you need to know about our engineering process and engagement model."
-1. **Q:** "Can we build just a web app or mobile app first without the whole system?"
-   **A:** "Absolutely. You can start with any single surface (Web, Mobile, or AI workflow). We architect it in a way that allows easy expansion into a full ecosystem later."
-2. **Q:** "How do you communicate during development?"
-   **A:** "Zero sales reps or project manager middle-men. You communicate directly with our core engineering team via dedicated Slack channels and bi-weekly sprint demos."
-3. **Q:** "What is the estimated timeline for an enterprise system?"
-   **A:** "MVP modules take 4–6 weeks, while complete multi-surface platforms take 8–12 weeks. We map out fixed milestones before writing code."
+**"Engineering Approach" সেকশন** *(টেকনিক্যাল লাইফসাইকেল, ক্লায়েন্ট-ফেসিং Delivery Process থেকে আলাদা):*
+- আইব্রো: "Engineering Approach"
+- হেডিং: "How we engineer, not just how we deliver."
+- **Desktop (md+):** ৬-স্টেজ পিল রো (আইকন + লেবেল, শেভরন দিয়ে কানেক্টেড, কোনো বিবরণ টেক্সট নেই): Design → Architecture → Development → Testing → Deployment → Continuous Improvement
+- **Mobile (md-এর নিচে, রিডিজাইনড):** ডেস্কটপ লেআউট কমপ্রেস করার বদলে সম্পূর্ণ আলাদা — একটা ভার্টিকাল টাইমলাইন, প্রতিটা স্টেপ ফুল-উইথ কার্ড (আইকন ব্যাজ + টাইটেল + এক-লাইন বিবরণ), আইকন কলামের মধ্য দিয়ে একটা একক কন্টিনিউয়াস লাইনে কানেক্টেড — কোনো জিগ-জ্যাগ/পিল/uneven wrapping নেই। সব কার্ডে সমান প্যাডিং/বর্ডার-রেডিয়াস, বিবরণের দৈর্ঘ্য প্রায় সমান রাখা হয়েছে যাতে কার্ড হাইট প্রাকৃতিকভাবে সামঞ্জস্যপূর্ণ থাকে।
 
-**Final CTA ব্যান্ড:**
-- হেডিং: "Ready to Build a Production-Grade System?"
-- সাব-টেক্সট: "Book a 30-minute technical discovery call. We'll analyze your project scope and provide a clear engineering roadmap."
-- বাটন: "Schedule a Discovery Call" + "Email Us Directly" লিংক
+**"Technology Ecosystem" সেকশন** *(পুরনো "Technologies" থেকে রিনেমড, কনডেন্সড স্ট্রিপের বদলে ক্যাটাগরাইজড গ্রিড):*
+- আইব্রো: "Technology Ecosystem"
+- ৫টা ক্যাটাগরি কলাম (প্রতিটা টেকের অরিজিনাল ব্র্যান্ড লোগো + অরিজিনাল ব্র্যান্ড কালারে, আগের চেয়ে বড় ফন্ট/আইকন সাইজে): **Backend** (Spring Boot, Node.js) · **Frontend** (React, Next.js) · **Mobile** (Flutter, React Native) · **AI** (Python, OpenAI, Claude, Gemini) · **Infrastructure** (Docker, AWS, PostgreSQL)
+- *(OpenAI ও AWS আগে জেনেরিক আইকন দেখাচ্ছিল যেহেতু `react-icons/si`-তে তাদের অরিজিনাল লোগো নেই — এখন `react-icons/bs` ও `react-icons/fa` থেকে রিয়েল ব্র্যান্ড মার্ক ব্যবহার করা হচ্ছে।)*
+- *(ব্র্যান্ড কালার হেক্স ভ্যালুগুলো `simple-icons` প্যাকেজ থেকে ভেরিফাই করা হয়েছে — মেমোরি থেকে গেস না। Node.js-এর অফিসিয়াল সবুজ আসলে `#5FA04E`, পুরনো `#339933` না। OpenAI ও AWS `simple-icons`-এ নেই বলে ওদের well-established ব্র্যান্ড কালার ব্যবহার করা হয়েছে: OpenAI `#000000`, AWS `#FF9900`।)*
+
+**"Delivery Process" সেকশন** (`id="process"`, পুরনো "Our Process" থেকে রিনেমড, স্টেপ-নাম বদলানো):
+- আইব্রো: "Delivery Process"
+- হেডিং: "How a client engagement actually runs."
+- সাব-টেক্সট: "A structured approach that takes your web, mobile, and AI vision from discovery to production, then keeps it running."
+1. **Discovery** — "We learn your business and lock scope and milestones before any code is written."
+2. **Planning** — "Technical design and wireframes, reviewed with you before development starts."
+3. **Build** — "Web, mobile, and AI workflows built under one codebase, with testing and security checks in every sprint."
+4. **Launch & Support** — "We ship to production with full documentation, a 30–90 day warranty, and optional ongoing maintenance."
+
+**FAQ সেকশন** *(কমিউনিকেশন প্রশ্নের বদলে "Existing Systems" প্রশ্ন যোগ):*
+- আইব্রো: "FAQ" / হেডিং: "Frequently Asked Questions"
+1. **Q:** "What's the estimated timeline for a full system?"
+   **A:** "MVPs take 4–6 weeks; full platforms take 8–12 weeks. Milestones are fixed before we write any code."
+2. **Q:** "Who owns the source code once the project is done?"
+   **A:** "You do — 100%, from day one. No license fees, no retained rights, no vendor lock-in."
+3. **Q:** "Can we sign an NDA before sharing project details?"
+   **A:** "Yes — just mention it when you reach out and we'll sign before any detailed scoping call."
+4. **Q:** "How do payments and milestones work?"
+   **A:** "Fixed milestones agreed upfront, with payment tied to each one. No hourly billing, no surprise invoices."
+5. **Q:** "Do you provide maintenance?"
+   **A:** "Yes. Every project includes a post-launch support window, plus optional ongoing maintenance plans after that."
+6. **Q:** "Can you work with our existing systems, or do we need to start from scratch?" *(নতুন)*
+   **A:** "Yes — we regularly integrate with and modernize existing systems. We start by auditing what you already have before recommending a full rebuild or incremental modernization."
+
+**Final CTA ব্যান্ড:** *(অপরিবর্তিত)*
+- আইব্রো: "Need a Product Engineering Partner?"
+- হেডিং: "Let's Discuss Your Project"
+- সাব-টেক্সট: "Book a 30-minute call. We'll review your scope and outline a clear plan to build it."
+- বাটন: "Book a Discovery Session" (লিংক `/start-a-project`) + "Email Us Directly" লিংক (mailto: hello@syntaxhubit.com)
+
+**হোমপেজ থেকে সরানো হয়েছে:**
+- **"Engineering Capabilities" (আগের "Engineering Team")** — এখন `/about` পেজে (কনটেন্ট অপরিবর্তিত, ৬টা ক্যাপাবিলিটি এরিয়া)
+- **"Partner With SyntaxHubIT"** — শুধু `/services`-এ থাকছে, হোমপেজ থেকে সরানো (আগে থেকেই সেখানে ছিল, তাই কনটেন্ট হারায়নি)
 
 ## `/services` পেজ
 
-- হেডিং: "Five ways we turn a rough idea into a shipped system."
-- ইন্ট্রো: "Pick one, or hand us the whole thing. Every service below has shipped in a real product — none of it is a slide-deck capability. Start with a napkin sketch or a half-formed idea; we'll take it from wireframe to a production system you actually own."
+*(সম্পূর্ণ রিবিল্ড — এন্টারপ্রাইজ B2B বায়ারদের জন্য: ডিসকভারি গ্রিড + ৪টা সেলফ-কন্টেইনড "সলিউশন" সেকশন, প্রতিটাতে একটা ইনলাইন অ্যাকর্ডিয়ন — পুরনো লম্বা scroll-stacked কার্ড আর পপআপ মডাল বাদ। `site.ts`-এর `services` ডেটাও রিস্ট্রাকচার করা হয়েছে: ৪টা সলিউশন এখন Enterprise Software / Web Applications / Mobile Applications / AI Solutions — আগে ছিল Custom Web Applications / Mobile App Development / AI Solutions & Business Automation / Backend Engineering & Cloud Infrastructure। বিস্তারিত: `SERVICES-CONTENT.md`।)*
 
-**৫টা সার্ভিস (স্ট্যাক সহ):**
+- মেটা টাইটেল: "Custom Software & AI Solutions — SyntaxHubIT"
 
-1. **Web Platforms & Portals**
-   বিবরণ: "High-concurrency web systems and B2B SaaS platforms, engineered for sub-second page loads, edge rendering, and robust REST/GraphQL APIs."
-   স্ট্যাক: Next.js, React, Node.js, Spring Boot, MySQL, Tailwind CSS
-   Problem/Solution:
-   - "Our website is slow and looks outdated — visitors bounce before they even see what we offer." → "We rebuild it on Next.js with edge rendering, so pages load in under a second even on mobile networks."
-   - "We need a client/B2B portal, but our current stack chokes when too many people log in at once." → "We architect the backend for high concurrency from day one — proper caching, connection pooling, and REST/GraphQL APIs built to scale."
-   - "Nobody on our team can maintain the current site — it's a black box built by a freelancer who's gone." → "We hand off clean, documented code on a standard stack, so any competent dev (ours or yours) can pick it up later."
+**১. Hero:**
+- আইব্রো: "Services" / হেডিং (H1): "Custom Software & AI Solutions Built Around Your Business."
+- সাব-টেক্সট: "We design and build secure web platforms, enterprise software, mobile applications, and AI-powered solutions tailored to your business — not off-the-shelf products."
+- CTA ১: "Start Your Project" (`/start-a-project`) · CTA ২: "Book Discovery Call" (`/contact`)
+- ট্রাস্ট স্ট্রিপ (কম্প্যাক্ট পিল): Source Code Ownership · Direct Engineer Access · Fixed Scope Projects · Post-Launch Support
 
-2. **Mobile Ecosystems**
-   বিবরণ: "Cross-platform mobile applications with offline-first synchronization, push notification pipelines, and seamless API sync — one codebase, every store."
-   স্ট্যাক: React Native, Flutter, Firebase, Node.js APIs
-   Problem/Solution:
-   - "We need an app on both iOS and Android, but building two separate native apps doubles our budget." → "We build one React Native / Flutter codebase that ships to both stores, cutting dev time and long-term maintenance in half."
-   - "Our field staff work in areas with no signal, and the app just breaks when they lose connection." → "We design offline-first, so the app keeps working locally and syncs automatically the moment connection returns."
-   - "People install the app once and never open it again." → "We wire up a proper push notification pipeline tied to real user behavior, so re-engagement isn't left to chance."
+**২. "Choose Your Solution" (ডিসকভারি গ্রিড):**
+- মোবাইলে ১ কলাম, ট্যাবলেট/ডেস্কটপে ২ কলাম, সমান-উচ্চতার কার্ড
+- প্রতিটা কার্ডে শুধু: আইকন, টাইটেল, এক-লাইন বিবরণ, "Best For" ট্যাগ, "View Details →" (মডাল/নেভিগেশন না — পেজের ভিতরেই সেই সলিউশনের সেকশনে স্মুথ-স্ক্রল করে, `#enterprise`/`#web`/`#mobile`/`#ai`)
+1. **Enterprise Software** — Best For: Growing Businesses · B2B SaaS · High-Traffic Platforms
+2. **Web Applications** — Best For: Startups · E-commerce · SMEs
+3. **Mobile Applications** — Best For: Startups · Field-Service Businesses · Consumer Apps
+4. **AI Solutions** — Best For: Support Teams · Operations Teams · Businesses New to AI
 
-3. **AI & Automation Pipelines**
-   বিবরণ: "Enterprise RAG systems, AI agents, and workflow automation — autonomous pipelines, custom fine-tuned LLMs, and low-latency vector search."
-   স্ট্যাক: OpenAI, Anthropic Claude, DeepSeek, Llama 3, LangChain, Pinecone, Python
-   Problem/Solution:
-   - "Our support team is drowning in repetitive tickets that answer questions already in our docs." → "We build a RAG-powered agent trained on your internal docs, so it resolves the repetitive ones and hands off only what actually needs a human."
-   - "We tried a chatbot before, but it confidently made up wrong answers." → "We ground every response in vector search over your real data, so answers are traceable to a source instead of guessed."
-   - "Our team spends hours every week manually moving data between tools." → "We build automation pipelines that connect those tools end-to-end, so the manual steps disappear entirely."
+**৩. ডিটেইলড সলিউশন সেকশন (৪টা, একই স্ট্রাকচার রিপিট):**
+প্রতিটাতে: আইকন+টাইটেল+ইন্ট্রো → **What We Build** (bullet list) → **Common Use Cases** (ইন্ডাস্ট্রি ট্যাগ) → **Technologies** (কম্প্যাক্ট চিপ) → **"View Typical Business Scenarios"** অ্যাকর্ডিয়ন (কোলাপ্সড ডিফল্ট, ইনলাইন এক্সপ্যান্ড — কখনো মডাল/নেভিগেট-এওয়ে না; ভিতরে ২টা সিনারিও: Problem → Solution → Business Outcome → Typical Delivery Range) → **"Included In Every Project"** (৬-আইটেম আইকন গ্রিড, প্রতি সেকশনে একই): Source Code Ownership · Technical Documentation · Deployment Assistance · Knowledge Transfer · Warranty · Post-launch Support। সেকশনগুলো white/neutral-50 ব্যান্ড অল্টারনেট করে।
 
-4. **Core Enterprise Architecture**
-   বিবরণ: "High-availability enterprise systems and backend infrastructure, built for a 99.99% uptime SLA, battle-tested data security protocols, and scalable database schemas."
-   স্ট্যাক: Spring Boot, Microservices, MySQL, PostgreSQL, Docker, Kubernetes, AWS, GCP
-   Problem/Solution:
-   - "Our system goes down during peak traffic — exactly when customers actually need it." → "We design load-tested microservices architecture with a 99.99% uptime SLA baked into the infrastructure, not bolted on after."
-   - "Our database is buckling as we grow — queries slow down every month." → "We re-architect the schema and scale the database layer properly, so growth doesn't mean a rebuild every year."
-   - "We failed a security audit and don't know where to even start fixing it." → "We implement battle-tested security protocols across the stack and document them, so the next audit is a formality, not a scramble."
+- **Enterprise Software:** What We Build = ERP, CRM, Internal Dashboards, Admin Panels। স্ট্যাক: Spring Boot, Microservices, PostgreSQL, Docker, Kubernetes, AWS। সিনারিও: (১) পিক ট্রাফিকে সিস্টেম ডাউন → লোড-টেস্টেড ব্যাকএন্ড, 6–10 সপ্তাহ। (২) সিকিউরিটি অডিটে ফেল → সিকিউরিটি বেস্ট প্র্যাকটিস + ডকুমেন্টেশন, 4–8 সপ্তাহ।
+- **Web Applications:** What We Build = Customer Portals, Marketplaces, Booking Systems, Marketing Sites। স্ট্যাক: Next.js, React, Node.js, Spring Boot, MySQL, Tailwind CSS। সিনারিও: (১) স্লো ওয়েবসাইট → Next.js এজ রেন্ডারিং, 3–5 সপ্তাহ। (২) B2B পোর্টাল কনকারেন্ট লোডে চোকিং → স্কেলেবল ব্যাকএন্ড, 6–10 সপ্তাহ।
+- **Mobile Applications:** What We Build = Customer Apps, Delivery Apps, Field Workforce Apps, Internal Apps। স্ট্যাক: React Native, Flutter, Firebase, Node.js APIs। সিনারিও: (১) দুই প্ল্যাটফর্মে ডাবল বাজেট → এক RN/Flutter কোডবেস, 6–10 সপ্তাহ। (২) নো-সিগন্যাল ফিল্ড স্টাফ → অফলাইন-ফার্স্ট, 8–12 সপ্তাহ।
+- **AI Solutions:** What We Build = AI Assistants, Chatbots, Knowledge Base AI, Document AI। স্ট্যাক: OpenAI, Anthropic Claude, LangChain, Pinecone, Python, DeepSeek। সিনারিও: (১) রিপিটেটিভ সাপোর্ট প্রশ্ন → ট্রেইনড AI অ্যাসিস্ট্যান্ট, 3–6 সপ্তাহ। (২) ভুল উত্তর দেওয়া চ্যাটবট → ভেক্টর-সার্চ-গ্রাউন্ডেড রেসপন্স, 4–8 সপ্তাহ।
 
-*(নোট: `site.ts`-এ ৪টা সার্ভিস object আছে array-তে, কিন্তু ফাইলের কমেন্টে "Five ways" ও UI হেডলাইনে "Five ways we turn a rough idea..." লেখা — আসলে বর্তমানে ডেটাতে ৪টা সার্ভিস আছে, ৫টা না। এটা কনটেন্ট মিসম্যাচ, ঠিক করা দরকার হতে পারে।)*
+**৪. "Flexible Engagement Models" (Delivery Models, ৪টা কার্ড):**
+আইব্রো: "Delivery Models" / হেডিং: "Flexible Engagement Models"
+1. **Fixed Scope Projects** — "A defined scope and milestone plan agreed upfront — no open-ended hourly billing."
+2. **Dedicated Engineering Team** — "A consistent team of engineers stays on your project from discovery to launch."
+3. **Team Extension** — "We work as an extension of your in-house team — direct access, no account managers."
+4. **Maintenance & Support** — "Ongoing plans that keep the system running, updated, and supported after launch."
 
-মডাল বাটন টেক্সট: "See problems we solve →" / মডালের ভিতরে "Talk to us about this" CTA
+**৫. FAQ (৬টা প্রশ্ন, services-specific — হোমপেজের payments প্রশ্নের বদলে "internal team" প্রশ্ন):**
+হেডিং: "Frequently Asked Questions" / সাব-টেক্সট: "Everything you need to know before starting a project with us."
+1. Who owns the source code? 2. Can you work with our internal team? 3. Can you sign an NDA? 4. Do you support existing systems? 5. How long does a typical project take? 6. Do you provide post-launch maintenance?
 
-শেষ CTA ব্যান্ড: "Know which one you need? Let's scope it." → "Start a Project"
+**৬. Final CTA:**
+হেডিং: "Ready to discuss your project?" / সাব-টেক্সট: "Tell us what you're building and we'll recommend the best approach." / CTA ১: "Start Your Project" (`/start-a-project`) · CTA ২: "Book Discovery Call" (`/contact`)
+
+**সম্পূর্ণ সরানো হয়েছে:** Who We Help (কম্পোনেন্ট রাখা হয়েছে, `/about`-এ এখনো ব্যবহৃত), Engineering Standards লিংক-আউট, Security & Warranty, Technologies কনডেন্সড স্ট্রিপ, You'll Receive, Process লিংক-আউট, পপআপ কেস-স্টাডি মডাল (`ServiceModal`/`ServiceScene` ফাইল ডিলিট), White-label/Partner সেকশন — এই ৫টা কম্পোনেন্ট ফাইল (`EngineeringStandards`, `SecurityWarranty`, `WhatYouReceive`, `ServiceModal`, `ServiceScene`, `PartnerSection`) ডিলিট করা হয়েছে যেহেতু এই পেজ ছাড়া আর কোথাও ব্যবহৃত হতো না।
 
 ## `/work` পেজ
 - হেডিং: "Everything we've built, filed by category."
@@ -134,14 +160,19 @@
 - শেষ CTA: "Building something similar?" → "Let's talk about your project →"
 
 ## `/about` পেজ
-- হেডিং: "A small team that ships whole systems."
-- বিবরণ প্যারা ১: "SyntaxHubIT is a lean development studio based in Dhaka, Bangladesh. We take a project from architecture through to a deployed website, mobile app, or piece of software — and the AI features that genuinely belong in it, rather than bolted on for a pitch deck."
-- বিবরণ প্যারা ২: "Staying small is deliberate. There's no account manager between you and the people writing the code — you talk directly to whoever is building your system, every week, for the life of the project."
-- **টিম (৩ রোল):**
-  1. Founder & Full-Stack / AI Engineer — "Architecture, backend systems (Spring Boot), AI integration, delivery."
-  2. Frontend & Mobile Engineer — "Web UI, Android/iOS apps."
-  3. Backend / QA Engineer — "APIs, database design, testing & deployment."
-- "How we work" ব্যান্ড: "Every engagement starts with an honest scoping conversation — what's actually achievable in the timeline and budget, not a padded feature list. We'd rather deliver a tight MVP that works than an ambitious spec that stalls."
+
+*(পূর্ণ বিস্তারিত কনটেন্টের জন্য `ABOUT-CONTENT.md` দেখুন — এখানে শুধু সংক্ষিপ্ত সারাংশ।)*
+
+- হেডিং (H1): "About SyntaxHubIT"
+- ইন্ট্রো: ফাউন্ডার-লেড অরিজিন স্টোরি (৩ প্যারাগ্রাফ) — জেনেরিক "software engineering studio" বিবরণ এবং ৩-জনের টিম গ্রিড আগেই সরানো হয়েছে
+- **Meet the Founder** সেকশন — Nur Sayed, Founder & Product Engineer, বায়ো + ফোকাস ট্যাগ
+- **Our Engineering Principles** — ৬টা কার্ড (Business Before Technology, Maintainable Architecture, Security by Default, Documentation Matters, Direct Communication, Long-Term Partnership)
+- **How We Work** — ৪টা কার্ড (Transparent Planning, Direct Engineer Access, Incremental Delivery, Support After Launch)
+- **Engineering Capabilities** *(নতুন — হোমপেজের রিডিজাইন পাসে এখানে সরানো হয়েছে)* — ৬টা ক্যাপাবিলিটি এরিয়া (Engineering Leadership, Product Engineering, Frontend Engineering, Backend Engineering, AI Engineering, Quality Assurance), কোনো হেডকাউন্ট বোঝায় না
+- **Who We Help** — Services পেজের মতোই ৩টা অডিয়েন্স
+- **Why SyntaxHubIT** — ৬টা চেকমার্ক (Founder-led Delivery, Documentation Included, Source Code Ownership, Long-Term Support, Direct Engineer Access, Engineering Standards)
+- **A Note From the Founder** — ক্লোজিং নোট + সিগনেচার
+- Final CTA: "Looking for a long-term engineering partner?" → "Let's Discuss Your Project"
 
 ## `/contact` পেজ
 - হেডিং: "Get in touch."
@@ -174,8 +205,10 @@
   6. **Ledger AI** (Finance) — "Automated bookkeeping that reconciles itself overnight."
 
 ## Footer
-- কলাম: Company (About/Work/Contact লিংক), Services (site.ts থেকে ডাইনামিক লিস্ট), Contact (email/phone/location)
-- কপিরাইট: "© [বছর] SyntaxHubIT. All systems operational."
+- কলাম: Company (About, Contact) · Services (site.ts থেকে ডাইনামিক লিস্ট) · **Work** (নতুন, আগে Company-এর ভিতরে ছিল — এখন আলাদা কলাম, "View All Work" লিংক) · Contact (email, location)
+- কমপ্যাক্ট টেক সামারি লাইন *(নতুন)*: "Built with Next.js, Spring Boot, React Native & OpenAI"
+- কপিরাইট: "© [বছর] SyntaxHubIT. Building reliable software for modern businesses." / "Business-first software engineering. Built in Bangladesh."
+- *(নোট: "Resources" কলাম ডিজাইন ব্রিফে সাজেস্ট করা হলেও ইচ্ছাকৃতভাবে বাদ দেওয়া হয়েছে — সাইটে এখনো কোনো ব্লগ/রিসোর্স কনটেন্ট নেই, খালি কলাম অসম্পূর্ণ লাগবে।)*
 
 ## Sanity-নির্ভর কনটেন্ট (CMS থেকে আসে, কোডে hardcode না)
 প্রতিটা প্রজেক্ট/কেস-স্টাডির জন্য এডিটর যা যা বসাতে পারেন:
@@ -198,10 +231,10 @@
 - অ্যাকর্ডিয়ন-স্টাইল FAQ (open/close height animation)
 
 ## Services পেজ ফিচার
-- **Scroll-triggered "stacking cards"** — স্ক্রল করার সাথে সাথে প্রতিটা সার্ভিস কার্ড জমা হতে থাকে, subtle scale/opacity পরিবর্তন হয়
-- Alternating dark/light থিম কার্ড-বাই-কার্ড
-- প্রতিটা কার্ডের টেক-স্ট্যাক ব্র্যান্ড আইকন সহ চিপ হিসেবে দেখানো (Next.js, React, Spring Boot ইত্যাদির রিয়েল লোগো)
-- **"See problems we solve" মডাল** — ক্লিক করলে popup খোলে, Esc কী বা বাইরে ক্লিক করলে বন্ধ হয়, মডাল খোলা অবস্থায় পেজ স্ক্রল লক থাকে
+*(রিবিল্ড করা হয়েছে — পুরনো scroll-stacking কার্ড আর পপআপ মডাল আর নেই)*
+- **ডিসকভারি গ্রিড** — ৪টা সমান-উচ্চতার কার্ড, "View Details" ক্লিকে পেজের ভিতরেই সংশ্লিষ্ট সলিউশন সেকশনে স্মুথ-স্ক্রল (anchor link, নেভিগেশন/মডাল না)
+- প্রতিটা সলিউশন সেকশনের টেক-স্ট্যাক ব্র্যান্ড আইকন সহ কম্প্যাক্ট চিপ হিসেবে দেখানো
+- **"View Typical Business Scenarios" ইনলাইন অ্যাকর্ডিয়ন** (প্রতিটা সলিউশন সেকশনে) — ক্লিকে পেজের ভিতরেই স্মুথলি এক্সপ্যান্ড হয় (height animation), কোনো পপআপ/মডাল না, keyboard-accessible (aria-expanded)
 
 ## Work / কেস-স্টাডি ফিচার
 - **ক্যাটাগরি ফিল্টার** (All/Web/Mobile/Software/AI) — ফিল্টার পাল্টালে ফেড ইন/আউট অ্যানিমেশন
@@ -250,5 +283,4 @@
 ## দ্রুত রেফারেন্সের জন্য: এখনো যা বাকি/অসম্পূর্ণ
 - Phone নাম্বার এখনো প্লেসহোল্ডার
 - Testimonials ফিচার বানানো আছে কিন্তু কোনো পেজে চালু করা হয়নি (রিয়েল কোট নেই বলে)
-- Services পেজের হেডলাইনে "Five ways" লেখা থাকলেও ডেটাতে বর্তমানে ৪টা সার্ভিস আছে
 - `/showcase` ডেমো পেজ প্রধান নেভিগেশনে লিংক করা নেই

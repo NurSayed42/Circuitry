@@ -1,40 +1,40 @@
-import { FileCheck2, Handshake, Users, Wrench } from "lucide-react";
+import { FileCheck2, Repeat, Users, Wrench } from "lucide-react";
 import Reveal from "@/components/Reveal";
 
 const model = [
   {
-    title: "Fixed Scope",
-    description: "Every project starts with a fixed scope and milestone plan — no open-ended hourly billing.",
+    title: "Fixed Scope Projects",
+    description: "A defined scope and milestone plan agreed upfront — no open-ended hourly billing.",
     icon: FileCheck2,
   },
   {
-    title: "Dedicated Team",
+    title: "Dedicated Engineering Team",
     description: "A consistent team of engineers stays on your project from discovery to launch.",
     icon: Users,
   },
   {
-    title: "Engineering Partner",
-    description: "We work as an extension of your team — direct access, no account managers in between.",
-    icon: Handshake,
+    title: "Team Extension",
+    description: "We work as an extension of your in-house team — direct access, no account managers.",
+    icon: Repeat,
   },
   {
-    title: "Maintenance",
-    description: "Optional ongoing plans keep the system running and updated after launch.",
+    title: "Maintenance & Support",
+    description: "Ongoing plans that keep the system running, updated, and supported after launch.",
     icon: Wrench,
   },
 ];
 
 export default function DeliveryModel() {
   return (
-    <section className="bg-white py-20 md:py-24">
+    <section className="bg-white py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
-          <div className="max-w-xl">
+          <div className="max-w-xl text-center mx-auto">
             <div className="font-mono text-[12px] uppercase tracking-widest text-blue">
-              How We Work
+              Delivery Models
             </div>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-              A delivery model built for accountability.
+              Flexible Engagement Models
             </h2>
           </div>
         </Reveal>

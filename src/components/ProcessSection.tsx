@@ -4,42 +4,22 @@ const steps = [
   {
     tag: "01",
     heading: "Discovery",
-    description: "We learn your business and map what the system actually needs to do.",
+    description: "We learn your business and lock scope and milestones before any code is written.",
   },
   {
     tag: "02",
     heading: "Planning",
-    description: "Scope, milestones, and dates get fixed before any code is written.",
+    description: "Technical design and wireframes, reviewed with you before development starts.",
   },
   {
     tag: "03",
-    heading: "Design",
-    description: "Wireframes and technical design, reviewed with you before we build.",
+    heading: "Build",
+    description: "Web, mobile, and AI workflows built under one codebase, with testing and security checks in every sprint.",
   },
   {
     tag: "04",
-    heading: "Development",
-    description: "Web, mobile, and AI workflows built under one consistent codebase.",
-  },
-  {
-    tag: "05",
-    heading: "Quality Assurance",
-    description: "Automated testing and security checks, reviewed live in sprint demos.",
-  },
-  {
-    tag: "06",
-    heading: "Deployment",
-    description: "We ship to production and hand over full source code and documentation.",
-  },
-  {
-    tag: "07",
-    heading: "Warranty",
-    description: "A 30–90 day warranty window covers fixes after launch at no extra cost.",
-  },
-  {
-    tag: "08",
-    heading: "Maintenance",
-    description: "Ongoing support plans for teams who want us to keep looking after the system.",
+    heading: "Launch & Support",
+    description: "We ship to production with full documentation, a 30–90 day warranty, and optional ongoing maintenance.",
   },
 ];
 
@@ -50,10 +30,10 @@ export default function ProcessSection() {
         <Reveal>
           <div className="max-w-2xl">
             <div className="font-mono text-[12px] uppercase tracking-widest text-blue">
-              Our Process
+              Delivery Process
             </div>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-              A mature, 8-step process from discovery to long-term support.
+              How a client engagement actually runs.
             </h2>
             <p className="mt-4 text-zinc-600">
               A structured approach that takes your web, mobile, and AI vision from

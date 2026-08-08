@@ -2,10 +2,20 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { faqs } from "@/lib/site";
+import { faqs as defaultFaqs } from "@/lib/site";
 import Reveal from "@/components/Reveal";
 
-export default function FaqSection() {
+type Faq = { question: string; answer: string };
+
+export default function FaqSection({
+  heading = "Frequently Asked Questions",
+  subtext = "Everything you need to know about our engineering process and engagement model.",
+  faqs = defaultFaqs,
+}: {
+  heading?: string;
+  subtext?: string;
+  faqs?: readonly Faq[];
+}) {
   return (
     <section className="bg-neutral-50 py-24">
       <div className="mx-auto max-w-3xl px-6">
@@ -13,12 +23,9 @@ export default function FaqSection() {
           <div className="text-center">
             <div className="font-mono text-[12px] uppercase tracking-widest text-blue">FAQ</div>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-              Frequently Asked Questions
+              {heading}
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-zinc-600">
-              Everything you need to know about our engineering process and
-              engagement model.
-            </p>
+            <p className="mx-auto mt-4 max-w-xl text-zinc-600">{subtext}</p>
           </div>
         </Reveal>
 

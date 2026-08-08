@@ -41,14 +41,14 @@ export default function MeetTheTeam() {
         <Reveal>
           <div className="max-w-xl">
             <div className="font-mono text-[12px] uppercase tracking-widest text-blue">
-              Engineering Team
+              Engineering Capabilities
             </div>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
               Founder-led, engineer-driven.
             </h2>
             <p className="mt-4 max-w-lg text-zinc-600">
-              No account manager between you and the people writing your code — every
-              engagement is covered end to end, from architecture to QA.
+              Every engagement is covered end to end, from architecture to QA —
+              across six core capability areas.
             </p>
           </div>
         </Reveal>

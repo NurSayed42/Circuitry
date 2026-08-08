@@ -12,6 +12,7 @@ Source files:
 - `src/components/FFounderSection.tsx`
 - `src/components/EngineeringPrinciples.tsx`
 - `src/components/HowWeWorkCards.tsx`
+- `src/components/MeetTheTeam.tsx` (moved here from the homepage during its enterprise-B2B redesign pass)
 - `src/components/WhoWeHelp.tsx` (shared with the Services page, same content)
 - `src/components/WhyChooseUs.tsx` (shared with the homepage; rendered here with different eyebrow/heading/reasons props)
 - `src/components/FounderNote.tsx`
@@ -72,7 +73,16 @@ Source files:
 
 ---
 
-## 5. "Who We Help"
+## 5. "Engineering Capabilities" *(moved here from the homepage)*
+
+- Eyebrow: "Engineering Capabilities"
+- Heading: "Founder-led, engineer-driven."
+- Subtext: "Every engagement is covered end to end, from architecture to QA — across six core capability areas."
+- Six capability areas (no implied headcount): Engineering Leadership · Product Engineering · Frontend Engineering · Backend Engineering · AI Engineering · Quality Assurance
+
+---
+
+## 6. "Who We Help"
 
 *(Reused component, identical to the Services page section.)*
 
@@ -84,7 +94,7 @@ Source files:
 
 ---
 
-## 6. "Why SyntaxHubIT"
+## 7. "Why SyntaxHubIT"
 
 *(Reused component, different content from the homepage's version of this section.)*
 
@@ -94,7 +104,7 @@ Source files:
 
 ---
 
-## 7. "A Note From the Founder"
+## 8. "A Note From the Founder"
 
 - Eyebrow: "A Note From the Founder"
 - Body:
@@ -106,7 +116,7 @@ Source files:
 
 ---
 
-## 8. Final CTA band
+## 9. Final CTA band
 
 - Heading: "Looking for a long-term engineering partner?"
 - Button: **Let's Discuss Your Project** (links to `/start-a-project`)
@@ -117,5 +127,6 @@ Source files:
 
 - **Removed entirely:** the generic "software engineering studio" description, the standalone "Mission" card, and the 3-person "The team" grid (headcount is no longer exposed on this page either, consistent with the homepage's "Meet the Team" → "Engineering Team" rework).
 - **Added:** a founder-led origin story in the intro, a full "Meet the Founder" bio section, "Our Engineering Principles" (6 cards), a 4-card "How We Work" (replacing a paragraph), a founder's closing note, and a dedicated CTA band.
+- **Engineering Capabilities relocated here** from the homepage during its enterprise-B2B redesign pass (homepage now leads with proof via Featured Systems instead of team/capability framing) — content unchanged, 6 capability areas, no headcount implied.
 - **Reused, not duplicated:** "Who We Help" (same component as Services) and "Why SyntaxHubIT" (same component as the homepage, now prop-driven so it can show different reasons/heading per page).
 - **Metadata added:** this page previously had no page-specific `<title>`/meta description (it inherited the site default); it now has its own.

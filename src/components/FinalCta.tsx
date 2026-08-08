@@ -15,8 +15,8 @@ export default function FinalCta() {
               Let&apos;s Discuss Your Project
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-zinc-600">
-              Book a 30-minute discovery session. We&apos;ll go through your project
-              scope and lay out a clear plan to build it.
+              Book a 30-minute call. We&apos;ll review your scope and outline a clear
+              plan to build it.
             </p>
 
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">

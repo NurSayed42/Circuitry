@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServicesClient from "@/components/ServicesClient";
 
 export const metadata: Metadata = {
-  title: "Custom Software Development Services — SyntaxHubIT",
+  title: "Custom Software & AI Solutions — SyntaxHubIT",
   description:
-    "Custom software development, AI solutions, mobile app development, and backend engineering for startups, growing businesses, and software partners.",
+    "Enterprise software, web platforms, mobile applications, and AI solutions built around your business — from MVPs to production platforms.",
 };
 
 export default function ServicesPage() {

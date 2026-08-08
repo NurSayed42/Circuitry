@@ -3,6 +3,7 @@ import Reveal from "@/components/Reveal";
 import FounderSection from "@/components/FounderSection";
 import EngineeringPrinciples from "@/components/EngineeringPrinciples";
 import HowWeWorkCards from "@/components/HowWeWorkCards";
+import MeetTheTeam from "@/components/MeetTheTeam";
 import WhoWeHelp from "@/components/WhoWeHelp";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import FounderNote from "@/components/FounderNote";
@@ -54,6 +55,8 @@ export default function AboutPage() {
       <EngineeringPrinciples />
 
       <HowWeWorkCards />
+
+      <MeetTheTeam />
 
       <WhoWeHelp />
 

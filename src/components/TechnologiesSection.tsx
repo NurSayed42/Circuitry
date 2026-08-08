@@ -1,4 +1,4 @@
-import { techIcons } from "@/lib/techIcons";
+import { techColors, techIcons } from "@/lib/techIcons";
 import Reveal from "@/components/Reveal";
 
 const technologies = [
@@ -16,7 +16,62 @@ const technologies = [
   "Gemini",
 ];
 
-export default function TechnologiesSection({ condensed = false }: { condensed?: boolean }) {
+const categories = [
+  { title: "Backend", items: ["Spring Boot", "Node.js"] },
+  { title: "Frontend", items: ["React", "Next.js"] },
+  { title: "Mobile", items: ["Flutter", "React Native"] },
+  { title: "AI", items: ["Python", "OpenAI", "Claude", "Gemini"] },
+  { title: "Infrastructure", items: ["Docker", "AWS", "PostgreSQL"] },
+];
+
+export default function TechnologiesSection({
+  condensed = false,
+  categorized = false,
+}: {
+  condensed?: boolean;
+  categorized?: boolean;
+}) {
+  if (categorized) {
+    return (
+      <section className="bg-neutral-50 py-16 md:py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <Reveal>
+            <div className="text-center">
+              <div className="font-mono text-[12px] uppercase tracking-widest text-blue">
+                Technology Ecosystem
+              </div>
+            </div>
+          </Reveal>
+
+          <div className="mt-8 grid grid-cols-2 gap-8 sm:grid-cols-3 md:grid-cols-5">
+            {categories.map((cat, ci) => (
+              <Reveal key={cat.title} delay={ci * 0.08}>
+                <div>
+                  <div className="font-mono text-xs uppercase tracking-widest text-zinc-500">
+                    {cat.title}
+                  </div>
+                  <div className="mt-3 flex flex-col gap-3">
+                    {cat.items.map((t) => {
+                      const Icon = techIcons[t];
+                      return (
+                        <span key={t} className="inline-flex items-center gap-2.5">
+                          {Icon && (
+                            <Icon className="h-5 w-5" style={{ color: techColors[t] ?? "#3F3F46" }} />
+                          )}
+                          <span className="font-mono text-base text-zinc-700">{t}</span>
+                        </span>
+                      );
+                    })}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   if (condensed) {
     return (
       <section className="bg-white py-10">
